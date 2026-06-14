@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Executive Profitability Dashboard</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">$$</div>
+        <div class="brand-text">
+          <h1>OptiMargin</h1>
+          <span>E-commerce Analytics</span>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <button class="nav-item active" data-tab="overview">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+          <span>Executive Summary</span>
+        </button>
+        <button class="nav-item" data-tab="leakage">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          <span>Profit Leakage</span>
+        </button>
+        <button class="nav-item" data-tab="regional">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"></path></svg>
+          <span>Regional Margins</span>
+        </button>
+        <button class="nav-item" data-tab="customers">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          <span>Customer Spend</span>
+        </button>
+        <button class="nav-item" data-tab="simulator">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+          <span>Leakage Simulator</span>
+        </button>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <p class="target-badge">Audience: CFO & VP of Sales</p>
+      </div>
+    </aside>
+    
+    <!-- Main Dashboard Area -->
+    <main class="main-content">
+      
+      <!-- Top Header -->
+      <header class="header">
+        <div class="header-left">
+          <h2 id="page-title">Executive Summary</h2>
+          <p class="subtitle">E-Commerce Sales & Profitability Audit (Jan 2024 - Jun 2026)</p>
+        </div>
+        <div class="header-right">
+          <div class="date-badge">Data Updated: 2026-06-14</div>
+        </div>
+      </header>
+
+      <!-- KPI Grid -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span>Gross Revenue</span>
+            <div class="kpi-icon rev-icon">📈</div>
+          </div>
+          <div class="kpi-value" id="kpi-gross-revenue">$0</div>
+          <div class="kpi-desc">Total top-line customer billings</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span>Discounts Issued</span>
+            <div class="kpi-icon disc-icon">🏷️</div>
+          </div>
+          <div class="kpi-value" id="kpi-discounts">$0</div>
+          <div class="kpi-desc" id="kpi-discount-pct">0% of gross revenue</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span>Net Sales</span>
+            <div class="kpi-icon net-icon">📦</div>
+          </div>
+          <div class="kpi-value" id="kpi-net-sales">$0</div>
+          <div class="kpi-desc">Gross Revenue minus discounts</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-header">
+            <span>Net Profit</span>
+            <div class="kpi-icon profit-icon">💰</div>
+          </div>
+          <div class="kpi-value" id="kpi-net-profit">$0</div>
+          <div class="kpi-desc" id="kpi-profit-margin">Margin: 0%</div>
+        </div>
+      </section>
+
+      <!-- Tab Content Area -->
+      <section class="tab-content">
+        
+        <!-- OVERVIEW TAB -->
+        <div class="tab-pane active" id="tab-overview">
+          <div class="grid-2x1">
+            <div class="chart-card glass-card">
+              <h3>Monthly Revenue & Profit Trends</h3>
+              <div class="chart-container">
+                <canvas id="trendChart"></canvas>
+              </div>
+            </div>
+            <div class="chart-card glass-card">
+              <h3>Category Sales & Margin Breakdown</h3>
+              <div class="chart-container">
+                <canvas id="categoryChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="grid-2x1" style="margin-top: 24px;">
+            <div class="glass-card">
+              <h3>Top Profit Contributor Subcategories</h3>
+              <div class="table-wrapper">
+                <table id="top-winners-table">
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Subcategory</th>
+                      <th>Sales</th>
+                      <th>Profit</th>
+                      <th>Margin</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Injected dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="glass-card">
+              <h3>Top Margin Drainer Subcategories</h3>
+              <div class="table-wrapper">
+                <table id="top-drainers-table">
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Subcategory</th>
+                      <th>Sales</th>
+                      <th>Profit</th>
+                      <th>Margin</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Injected dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROFIT LEAKAGE TAB -->
+        <div class="tab-pane" id="tab-leakage">
+          <div class="grid-1x2">
+            <div class="glass-card">
+              <h3>Revenue Erosion Waterfall (Leakage Vectors)</h3>
+              <p class="description">Quantifying top-line leakage through promotions, returns, and logistics. All figures are based on historical actuals.</p>
+              <div class="chart-container" style="height: 300px;">
+                <canvas id="leakageWaterfallChart"></canvas>
+              </div>
+            </div>
+            <div class="glass-card flex-col">
+              <div class="alert-box warning-alert">
+                <h4>⚠️ Statistical Insight: The Promotion Tipping Point</h4>
+                <p>A Pearson correlation analysis yields a coefficient of <strong id="correlation-coef">-0.00</strong> between discounts and profit margins. 
+                Our model identifies that discounting <strong>above <span id="tipping-point-callout">0%</span></strong> leads to net negative margins. Capping discount rates is our highest leverage profit recovery action.</p>
+              </div>
+              <div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: center;">
+                <h4 style="margin-bottom: 12px; color: var(--text-secondary);">Leakage Breakdown by Category</h4>
+                <div class="table-wrapper">
+                  <table id="leakage-table">
+                    <thead>
+                      <tr>
+                        <th>Category</th>
+                        <th>Gross Rev</th>
+                        <th>Promo Loss</th>
+                        <th>Return Loss</th>
+                        <th>Shipping Cost</th>
+                        <th>Net Profit</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <!-- Injected dynamically -->
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card" style="margin-top: 24px;">
+            <h3>Discount Level Margin Impact</h3>
+            <div class="chart-container" style="height: 250px;">
+              <canvas id="discountImpactChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- REGIONAL TAB -->
+        <div class="tab-pane" id="tab-regional">
+          <div class="grid-2x1">
+            <div class="glass-card">
+              <h3>Regional Net Sales & Profit Margins</h3>
+              <div class="chart-container">
+                <canvas id="regionalSalesChart"></canvas>
+              </div>
+            </div>
+            <div class="glass-card">
+              <h3>Regional Performance Matrix</h3>
+              <p class="description">Subcategory margins ranked within regions (1 = highest margin subcategory in region).</p>
+              <div class="table-wrapper">
+                <table id="regional-rank-table">
+                  <thead>
+                    <tr>
+                      <th>Region</th>
+                      <th>Subcategory</th>
+                      <th>Sales</th>
+                      <th>Profit</th>
+                      <th>Margin %</th>
+                      <th>Regional Rank</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Injected dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CUSTOMER TAB -->
+        <div class="tab-pane" id="tab-customers">
+          <div class="grid-1x2">
+            <div class="glass-card">
+              <h3>Customer Concentration Deciles (Pareto Analysis)</h3>
+              <p class="description">Customers are divided into 10 groups (Decile 1 = highest spending). This highlights our dependency on high-value cohorts.</p>
+              <div class="chart-container" style="height: 350px;">
+                <canvas id="customerDecileChart"></canvas>
+              </div>
+            </div>
+            <div class="glass-card">
+              <h3>Customer Concentration Data</h3>
+              <div class="table-wrapper">
+                <table id="customer-decile-table">
+                  <thead>
+                    <tr>
+                      <th>Decile</th>
+                      <th>Customer Count</th>
+                      <th>Decile Sales</th>
+                      <th>Decile Profit</th>
+                      <th>Sales % of Total</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- Injected dynamically -->
+                  </tbody>
+                </table>
+              </div>
+              <div class="alert-box info-alert" style="margin-top: 24px;">
+                <h4>💡 Concentration Takeaway</h4>
+                <p>The top 10% (Decile 1) accounts for <span id="top-decile-sales-share">0%</span> of overall revenue. Customer success and custom pricing should be heavily concentrated here, while lower deciles need automation to prevent margins from eroding on low orders.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIMULATOR TAB -->
+        <div class="tab-pane" id="tab-simulator">
+          <div class="grid-1x2">
+            <div class="glass-card flex-col">
+              <h3>Margin Optimization Simulator</h3>
+              <p class="description">Model the financial impact of business rule changes (discount caps, return prevention, and shipping rate optimization).</p>
+              
+              <div class="simulator-controls" style="margin-top: 24px;">
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="slider-discount-cap">Cap Maximum Discount Rate</label>
+                    <span class="control-value" id="val-discount-cap">60%</span>
+                  </div>
+                  <input type="range" id="slider-discount-cap" min="15" max="60" step="5" value="60">
+                  <span class="control-help">Caps promo discounts at this level. Transactions with higher discounts will be set to this cap.</span>
+                </div>
+                
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="slider-return-reduction">Reduce Return Rate By</label>
+                    <span class="control-value" id="val-return-reduction">0%</span>
+                  </div>
+                  <input type="range" id="slider-return-reduction" min="0" max="50" step="5" value="0">
+                  <span class="control-help">Simulates better sizing charts, electronics validation, or quality assurance to curb returns.</span>
+                </div>
+                
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="slider-shipping-efficiency">Optimize Shipping Costs By</label>
+                    <span class="control-value" id="val-shipping-efficiency">0%</span>
+                  </div>
+                  <input type="range" id="slider-shipping-efficiency" min="0" max="30" step="5" value="0">
+                  <span class="control-help">Simulates carrier rate renegotiations or consolidations.</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="glass-card flex-col simulator-results-card">
+              <h3>Simulated Financial Impact</h3>
+              
+              <div class="sim-metrics">
+                <div class="sim-metric-box">
+                  <span>Additional Net Profit</span>
+                  <div class="sim-value positive" id="sim-profit-delta">+$0</div>
+                  <span class="subtext">Recovered margin leakage</span>
+                </div>
+                <div class="sim-metric-box">
+                  <span>New Profit Margin</span>
+                  <div class="sim-value" id="sim-new-margin">0.0%</div>
+                  <span class="subtext" id="sim-margin-delta">Previous: 0.0%</span>
+                </div>
+              </div>
+              
+              <div class="sim-chart-container" style="flex-grow: 1; position: relative;">
+                <canvas id="simulatorComparisonChart"></canvas>
+              </div>
+              
+              <div class="alert-box success-alert" id="sim-success-alert">
+                <h4>🚀 Business Case Recommendation</h4>
+                <p>Implementing these caps and operations changes can recover up to <strong id="sim-recommendation-profit">$0</strong> annually, raising margins by <strong id="sim-recommendation-margin-pct">0%</strong>. This represents a high-leverage initiative for the CFO to prioritize.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+      
+    </main>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

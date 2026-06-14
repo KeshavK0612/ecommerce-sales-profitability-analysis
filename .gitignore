@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+.DS_Store
+.env
+.env.local
+
+# Local Database & Large Data files (recreated by scripts)
+data/processed/ecommerce.db
+
+# Build outputs
+# Note: we exclude dist/ here. To deploy to GitHub Pages, we can use a dedicated branch (gh-pages) or local command
+dashboard/dist/

@@ -1,0 +1,978 @@
+{
+  "kpis": {
+    "gross_revenue": 5864074.3,
+    "discounts": 485323.07,
+    "net_sales": 4828292.93,
+    "cogs": 3590781.23,
+    "shipping": 68348.8,
+    "net_profit": 1169162.16,
+    "net_margin_pct": 24.21,
+    "return_rate_pct": 10.45,
+    "order_count": 4998,
+    "customer_count": 797,
+    "aov": 966.05
+  },
+  "mom_trends": [
+    {
+      "month": "2024-01",
+      "sales": 147133.18,
+      "profit": 38905.29,
+      "sales_growth_pct": 0.0,
+      "profit_growth_pct": 0.0
+    },
+    {
+      "month": "2024-02",
+      "sales": 127093.2,
+      "profit": 19451.22,
+      "sales_growth_pct": -13.62,
+      "profit_growth_pct": -50.0
+    },
+    {
+      "month": "2024-03",
+      "sales": 188934.47,
+      "profit": 40051.91,
+      "sales_growth_pct": 48.66,
+      "profit_growth_pct": 105.91
+    },
+    {
+      "month": "2024-04",
+      "sales": 170072.82,
+      "profit": 43776.1,
+      "sales_growth_pct": -9.98,
+      "profit_growth_pct": 9.3
+    },
+    {
+      "month": "2024-05",
+      "sales": 143628.6,
+      "profit": 37561.51,
+      "sales_growth_pct": -15.55,
+      "profit_growth_pct": -14.2
+    },
+    {
+      "month": "2024-06",
+      "sales": 142979.49,
+      "profit": 34515.4,
+      "sales_growth_pct": -0.45,
+      "profit_growth_pct": -8.11
+    },
+    {
+      "month": "2024-07",
+      "sales": 163487.43,
+      "profit": 45202.08,
+      "sales_growth_pct": 14.34,
+      "profit_growth_pct": 30.96
+    },
+    {
+      "month": "2024-08",
+      "sales": 189768.37,
+      "profit": 48299.17,
+      "sales_growth_pct": 16.08,
+      "profit_growth_pct": 6.85
+    },
+    {
+      "month": "2024-09",
+      "sales": 189631.77,
+      "profit": 54219.93,
+      "sales_growth_pct": -0.07,
+      "profit_growth_pct": 12.26
+    },
+    {
+      "month": "2024-10",
+      "sales": 139587.37,
+      "profit": 32441.56,
+      "sales_growth_pct": -26.39,
+      "profit_growth_pct": -40.17
+    },
+    {
+      "month": "2024-11",
+      "sales": 187987.13,
+      "profit": 42662.03,
+      "sales_growth_pct": 34.67,
+      "profit_growth_pct": 31.5
+    },
+    {
+      "month": "2024-12",
+      "sales": 139426.26,
+      "profit": 28931.63,
+      "sales_growth_pct": -25.83,
+      "profit_growth_pct": -32.18
+    },
+    {
+      "month": "2025-01",
+      "sales": 151539.82,
+      "profit": 27265.98,
+      "sales_growth_pct": 8.69,
+      "profit_growth_pct": -5.76
+    },
+    {
+      "month": "2025-02",
+      "sales": 168110.6,
+      "profit": 38901.03,
+      "sales_growth_pct": 10.93,
+      "profit_growth_pct": 42.67
+    },
+    {
+      "month": "2025-03",
+      "sales": 159520.52,
+      "profit": 38037.74,
+      "sales_growth_pct": -5.11,
+      "profit_growth_pct": -2.22
+    },
+    {
+      "month": "2025-04",
+      "sales": 155471.15,
+      "profit": 35327.43,
+      "sales_growth_pct": -2.54,
+      "profit_growth_pct": -7.13
+    },
+    {
+      "month": "2025-05",
+      "sales": 181490.71,
+      "profit": 44165.66,
+      "sales_growth_pct": 16.74,
+      "profit_growth_pct": 25.02
+    },
+    {
+      "month": "2025-06",
+      "sales": 166255.99,
+      "profit": 43563.49,
+      "sales_growth_pct": -8.39,
+      "profit_growth_pct": -1.36
+    },
+    {
+      "month": "2025-07",
+      "sales": 143836.71,
+      "profit": 41726.02,
+      "sales_growth_pct": -13.48,
+      "profit_growth_pct": -4.22
+    },
+    {
+      "month": "2025-08",
+      "sales": 176536.69,
+      "profit": 41384.83,
+      "sales_growth_pct": 22.73,
+      "profit_growth_pct": -0.82
+    },
+    {
+      "month": "2025-09",
+      "sales": 190091.82,
+      "profit": 43890.37,
+      "sales_growth_pct": 7.68,
+      "profit_growth_pct": 6.05
+    },
+    {
+      "month": "2025-10",
+      "sales": 203550.9,
+      "profit": 51934.5,
+      "sales_growth_pct": 7.08,
+      "profit_growth_pct": 18.33
+    },
+    {
+      "month": "2025-11",
+      "sales": 138474.33,
+      "profit": 31634.25,
+      "sales_growth_pct": -31.97,
+      "profit_growth_pct": -39.09
+    },
+    {
+      "month": "2025-12",
+      "sales": 179955.24,
+      "profit": 49763.54,
+      "sales_growth_pct": 29.96,
+      "profit_growth_pct": 57.31
+    },
+    {
+      "month": "2026-01",
+      "sales": 156722.11,
+      "profit": 32079.63,
+      "sales_growth_pct": -12.91,
+      "profit_growth_pct": -35.54
+    },
+    {
+      "month": "2026-02",
+      "sales": 160068.87,
+      "profit": 36045.19,
+      "sales_growth_pct": 2.14,
+      "profit_growth_pct": 12.36
+    },
+    {
+      "month": "2026-03",
+      "sales": 202060.63,
+      "profit": 55979.96,
+      "sales_growth_pct": 26.23,
+      "profit_growth_pct": 55.3
+    },
+    {
+      "month": "2026-04",
+      "sales": 184476.26,
+      "profit": 46645.26,
+      "sales_growth_pct": -8.7,
+      "profit_growth_pct": -16.68
+    },
+    {
+      "month": "2026-05",
+      "sales": 174703.81,
+      "profit": 45157.87,
+      "sales_growth_pct": -5.3,
+      "profit_growth_pct": -3.19
+    },
+    {
+      "month": "2026-06",
+      "sales": 5696.68,
+      "profit": -358.42,
+      "sales_growth_pct": -96.74,
+      "profit_growth_pct": -100.79
+    }
+  ],
+  "regional_performance": [
+    {
+      "region": "Central",
+      "category": "Office Supplies",
+      "subcategory": "Fasteners",
+      "sales": 19259.89,
+      "net_profit": 11825.63,
+      "margin_pct": 61.4,
+      "margin_rank_in_region": 1
+    },
+    {
+      "region": "Central",
+      "category": "Office Supplies",
+      "subcategory": "Appliances",
+      "sales": 21849.99,
+      "net_profit": 11668.3,
+      "margin_pct": 53.4,
+      "margin_rank_in_region": 2
+    },
+    {
+      "region": "Central",
+      "category": "Office Supplies",
+      "subcategory": "Binders",
+      "sales": 21318.14,
+      "net_profit": 10936.03,
+      "margin_pct": 51.3,
+      "margin_rank_in_region": 3
+    },
+    {
+      "region": "Central",
+      "category": "Office Supplies",
+      "subcategory": "Art",
+      "sales": 19453.59,
+      "net_profit": 9514.65,
+      "margin_pct": 48.91,
+      "margin_rank_in_region": 4
+    },
+    {
+      "region": "Central",
+      "category": "Office Supplies",
+      "subcategory": "Paper",
+      "sales": 22178.2,
+      "net_profit": 10324.59,
+      "margin_pct": 46.55,
+      "margin_rank_in_region": 5
+    },
+    {
+      "region": "Central",
+      "category": "Electronics",
+      "subcategory": "Laptops",
+      "sales": 164488.01,
+      "net_profit": 64253.96,
+      "margin_pct": 39.06,
+      "margin_rank_in_region": 6
+    },
+    {
+      "region": "Central",
+      "category": "Electronics",
+      "subcategory": "Printers",
+      "sales": 192806.54,
+      "net_profit": 70772.34,
+      "margin_pct": 36.71,
+      "margin_rank_in_region": 7
+    },
+    {
+      "region": "Central",
+      "category": "Electronics",
+      "subcategory": "Phones",
+      "sales": 232678.06,
+      "net_profit": 79041.46,
+      "margin_pct": 33.97,
+      "margin_rank_in_region": 8
+    },
+    {
+      "region": "Central",
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "sales": 171906.38,
+      "net_profit": 58313.13,
+      "margin_pct": 33.92,
+      "margin_rank_in_region": 9
+    },
+    {
+      "region": "Central",
+      "category": "Furniture",
+      "subcategory": "Furnishings",
+      "sales": 127556.18,
+      "net_profit": 6873.35,
+      "margin_pct": 5.39,
+      "margin_rank_in_region": 10
+    },
+    {
+      "region": "Central",
+      "category": "Furniture",
+      "subcategory": "Bookcases",
+      "sales": 120186.18,
+      "net_profit": 1162.98,
+      "margin_pct": 0.97,
+      "margin_rank_in_region": 11
+    },
+    {
+      "region": "Central",
+      "category": "Furniture",
+      "subcategory": "Tables",
+      "sales": 128487.34,
+      "net_profit": -4830.33,
+      "margin_pct": -3.76,
+      "margin_rank_in_region": 12
+    },
+    {
+      "region": "Central",
+      "category": "Furniture",
+      "subcategory": "Chairs",
+      "sales": 76658.98,
+      "net_profit": -4672.21,
+      "margin_pct": -6.09,
+      "margin_rank_in_region": 13
+    },
+    {
+      "region": "East",
+      "category": "Office Supplies",
+      "subcategory": "Fasteners",
+      "sales": 13319.07,
+      "net_profit": 7490.6,
+      "margin_pct": 56.24,
+      "margin_rank_in_region": 1
+    },
+    {
+      "region": "East",
+      "category": "Office Supplies",
+      "subcategory": "Binders",
+      "sales": 16784.0,
+      "net_profit": 9359.55,
+      "margin_pct": 55.76,
+      "margin_rank_in_region": 2
+    },
+    {
+      "region": "East",
+      "category": "Office Supplies",
+      "subcategory": "Appliances",
+      "sales": 13597.1,
+      "net_profit": 7370.41,
+      "margin_pct": 54.21,
+      "margin_rank_in_region": 3
+    },
+    {
+      "region": "East",
+      "category": "Office Supplies",
+      "subcategory": "Art",
+      "sales": 16143.91,
+      "net_profit": 8581.68,
+      "margin_pct": 53.16,
+      "margin_rank_in_region": 4
+    },
+    {
+      "region": "East",
+      "category": "Office Supplies",
+      "subcategory": "Paper",
+      "sales": 22663.15,
+      "net_profit": 10362.43,
+      "margin_pct": 45.72,
+      "margin_rank_in_region": 5
+    },
+    {
+      "region": "East",
+      "category": "Electronics",
+      "subcategory": "Laptops",
+      "sales": 129463.53,
+      "net_profit": 50464.73,
+      "margin_pct": 38.98,
+      "margin_rank_in_region": 6
+    },
+    {
+      "region": "East",
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "sales": 169004.06,
+      "net_profit": 64235.56,
+      "margin_pct": 38.01,
+      "margin_rank_in_region": 7
+    },
+    {
+      "region": "East",
+      "category": "Electronics",
+      "subcategory": "Phones",
+      "sales": 190860.3,
+      "net_profit": 65486.47,
+      "margin_pct": 34.31,
+      "margin_rank_in_region": 8
+    },
+    {
+      "region": "East",
+      "category": "Electronics",
+      "subcategory": "Printers",
+      "sales": 167939.74,
+      "net_profit": 54559.08,
+      "margin_pct": 32.49,
+      "margin_rank_in_region": 9
+    },
+    {
+      "region": "East",
+      "category": "Furniture",
+      "subcategory": "Furnishings",
+      "sales": 108071.46,
+      "net_profit": -4029.99,
+      "margin_pct": -3.73,
+      "margin_rank_in_region": 10
+    },
+    {
+      "region": "East",
+      "category": "Furniture",
+      "subcategory": "Tables",
+      "sales": 90448.25,
+      "net_profit": -5109.18,
+      "margin_pct": -5.65,
+      "margin_rank_in_region": 11
+    },
+    {
+      "region": "East",
+      "category": "Furniture",
+      "subcategory": "Chairs",
+      "sales": 69369.86,
+      "net_profit": -5336.38,
+      "margin_pct": -7.69,
+      "margin_rank_in_region": 12
+    },
+    {
+      "region": "East",
+      "category": "Furniture",
+      "subcategory": "Bookcases",
+      "sales": 85239.08,
+      "net_profit": -10410.59,
+      "margin_pct": -12.21,
+      "margin_rank_in_region": 13
+    },
+    {
+      "region": "South",
+      "category": "Office Supplies",
+      "subcategory": "Fasteners",
+      "sales": 18520.77,
+      "net_profit": 11014.44,
+      "margin_pct": 59.47,
+      "margin_rank_in_region": 1
+    },
+    {
+      "region": "South",
+      "category": "Office Supplies",
+      "subcategory": "Appliances",
+      "sales": 20201.05,
+      "net_profit": 11419.23,
+      "margin_pct": 56.53,
+      "margin_rank_in_region": 2
+    },
+    {
+      "region": "South",
+      "category": "Office Supplies",
+      "subcategory": "Binders",
+      "sales": 20532.08,
+      "net_profit": 10530.15,
+      "margin_pct": 51.29,
+      "margin_rank_in_region": 3
+    },
+    {
+      "region": "South",
+      "category": "Office Supplies",
+      "subcategory": "Art",
+      "sales": 20172.88,
+      "net_profit": 9940.57,
+      "margin_pct": 49.28,
+      "margin_rank_in_region": 4
+    },
+    {
+      "region": "South",
+      "category": "Office Supplies",
+      "subcategory": "Paper",
+      "sales": 19553.43,
+      "net_profit": 9307.05,
+      "margin_pct": 47.6,
+      "margin_rank_in_region": 5
+    },
+    {
+      "region": "South",
+      "category": "Electronics",
+      "subcategory": "Phones",
+      "sales": 203549.81,
+      "net_profit": 79101.6,
+      "margin_pct": 38.86,
+      "margin_rank_in_region": 6
+    },
+    {
+      "region": "South",
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "sales": 170059.62,
+      "net_profit": 63396.23,
+      "margin_pct": 37.28,
+      "margin_rank_in_region": 7
+    },
+    {
+      "region": "South",
+      "category": "Electronics",
+      "subcategory": "Laptops",
+      "sales": 136854.88,
+      "net_profit": 50990.39,
+      "margin_pct": 37.26,
+      "margin_rank_in_region": 8
+    },
+    {
+      "region": "South",
+      "category": "Electronics",
+      "subcategory": "Printers",
+      "sales": 191496.96,
+      "net_profit": 66924.87,
+      "margin_pct": 34.95,
+      "margin_rank_in_region": 9
+    },
+    {
+      "region": "South",
+      "category": "Furniture",
+      "subcategory": "Bookcases",
+      "sales": 93332.17,
+      "net_profit": 6609.02,
+      "margin_pct": 7.08,
+      "margin_rank_in_region": 10
+    },
+    {
+      "region": "South",
+      "category": "Furniture",
+      "subcategory": "Furnishings",
+      "sales": 127468.89,
+      "net_profit": -3408.27,
+      "margin_pct": -2.67,
+      "margin_rank_in_region": 11
+    },
+    {
+      "region": "South",
+      "category": "Furniture",
+      "subcategory": "Chairs",
+      "sales": 73736.0,
+      "net_profit": -3004.4,
+      "margin_pct": -4.07,
+      "margin_rank_in_region": 12
+    },
+    {
+      "region": "South",
+      "category": "Furniture",
+      "subcategory": "Tables",
+      "sales": 118144.25,
+      "net_profit": -10641.26,
+      "margin_pct": -9.01,
+      "margin_rank_in_region": 13
+    },
+    {
+      "region": "West",
+      "category": "Office Supplies",
+      "subcategory": "Fasteners",
+      "sales": 14190.6,
+      "net_profit": 8280.03,
+      "margin_pct": 58.35,
+      "margin_rank_in_region": 1
+    },
+    {
+      "region": "West",
+      "category": "Office Supplies",
+      "subcategory": "Appliances",
+      "sales": 18613.76,
+      "net_profit": 9987.86,
+      "margin_pct": 53.66,
+      "margin_rank_in_region": 2
+    },
+    {
+      "region": "West",
+      "category": "Office Supplies",
+      "subcategory": "Art",
+      "sales": 20757.04,
+      "net_profit": 10696.9,
+      "margin_pct": 51.53,
+      "margin_rank_in_region": 3
+    },
+    {
+      "region": "West",
+      "category": "Office Supplies",
+      "subcategory": "Binders",
+      "sales": 18956.8,
+      "net_profit": 9686.94,
+      "margin_pct": 51.1,
+      "margin_rank_in_region": 4
+    },
+    {
+      "region": "West",
+      "category": "Office Supplies",
+      "subcategory": "Paper",
+      "sales": 19202.01,
+      "net_profit": 8656.39,
+      "margin_pct": 45.08,
+      "margin_rank_in_region": 5
+    },
+    {
+      "region": "West",
+      "category": "Electronics",
+      "subcategory": "Laptops",
+      "sales": 147932.74,
+      "net_profit": 57846.05,
+      "margin_pct": 39.1,
+      "margin_rank_in_region": 6
+    },
+    {
+      "region": "West",
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "sales": 167061.62,
+      "net_profit": 64164.2,
+      "margin_pct": 38.41,
+      "margin_rank_in_region": 7
+    },
+    {
+      "region": "West",
+      "category": "Electronics",
+      "subcategory": "Phones",
+      "sales": 199940.41,
+      "net_profit": 74199.42,
+      "margin_pct": 37.11,
+      "margin_rank_in_region": 8
+    },
+    {
+      "region": "West",
+      "category": "Electronics",
+      "subcategory": "Printers",
+      "sales": 172139.85,
+      "net_profit": 58516.42,
+      "margin_pct": 33.99,
+      "margin_rank_in_region": 9
+    },
+    {
+      "region": "West",
+      "category": "Furniture",
+      "subcategory": "Tables",
+      "sales": 123137.97,
+      "net_profit": 2170.99,
+      "margin_pct": 1.76,
+      "margin_rank_in_region": 10
+    },
+    {
+      "region": "West",
+      "category": "Furniture",
+      "subcategory": "Furnishings",
+      "sales": 112736.04,
+      "net_profit": -1586.78,
+      "margin_pct": -1.41,
+      "margin_rank_in_region": 11
+    },
+    {
+      "region": "West",
+      "category": "Furniture",
+      "subcategory": "Bookcases",
+      "sales": 111266.98,
+      "net_profit": -7935.39,
+      "margin_pct": -7.13,
+      "margin_rank_in_region": 12
+    },
+    {
+      "region": "West",
+      "category": "Furniture",
+      "subcategory": "Chairs",
+      "sales": 77003.33,
+      "net_profit": -5908.74,
+      "margin_pct": -7.67,
+      "margin_rank_in_region": 13
+    }
+  ],
+  "discount_impact": [
+    {
+      "discount_percent": 0.0,
+      "item_count": 5309,
+      "gross_sales": 3608014.99,
+      "net_sales": 3333738.87,
+      "net_profit": 1074972.99,
+      "net_margin_pct": 32.25,
+      "return_rate_pct": 7.52
+    },
+    {
+      "discount_percent": 0.05,
+      "item_count": 473,
+      "gross_sales": 289979.83,
+      "net_sales": 243396.35,
+      "net_profit": 88286.67,
+      "net_margin_pct": 36.27,
+      "return_rate_pct": 8.25
+    },
+    {
+      "discount_percent": 0.1,
+      "item_count": 682,
+      "gross_sales": 439748.81,
+      "net_sales": 334637.57,
+      "net_profit": 66791.11,
+      "net_margin_pct": 19.96,
+      "return_rate_pct": 9.24
+    },
+    {
+      "discount_percent": 0.15,
+      "item_count": 366,
+      "gross_sales": 388555.22,
+      "net_sales": 290583.14,
+      "net_profit": 45027.24,
+      "net_margin_pct": 15.5,
+      "return_rate_pct": 11.75
+    },
+    {
+      "discount_percent": 0.2,
+      "item_count": 676,
+      "gross_sales": 419040.76,
+      "net_sales": 292748.52,
+      "net_profit": 35320.72,
+      "net_margin_pct": 12.07,
+      "return_rate_pct": 10.5
+    },
+    {
+      "discount_percent": 0.25,
+      "item_count": 207,
+      "gross_sales": 252198.69,
+      "net_sales": 168143.34,
+      "net_profit": 27253.26,
+      "net_margin_pct": 16.21,
+      "return_rate_pct": 13.53
+    },
+    {
+      "discount_percent": 0.3,
+      "item_count": 189,
+      "gross_sales": 142719.28,
+      "net_sales": 62449.41,
+      "net_profit": -48344.67,
+      "net_margin_pct": -77.41,
+      "return_rate_pct": 37.04
+    },
+    {
+      "discount_percent": 0.4,
+      "item_count": 268,
+      "gross_sales": 38840.02,
+      "net_sales": 18557.33,
+      "net_profit": 3330.68,
+      "net_margin_pct": 17.95,
+      "return_rate_pct": 19.4
+    },
+    {
+      "discount_percent": 0.5,
+      "item_count": 156,
+      "gross_sales": 112498.04,
+      "net_sales": 38268.15,
+      "net_profit": -49666.64,
+      "net_margin_pct": -129.79,
+      "return_rate_pct": 28.21
+    },
+    {
+      "discount_percent": 0.6,
+      "item_count": 178,
+      "gross_sales": 136294.36,
+      "net_sales": 37566.83,
+      "net_profit": -68317.91,
+      "net_margin_pct": -181.86,
+      "return_rate_pct": 29.21
+    },
+    {
+      "discount_percent": 0.7,
+      "item_count": 260,
+      "gross_sales": 36184.3,
+      "net_sales": 8203.42,
+      "net_profit": -5491.29,
+      "net_margin_pct": -66.94,
+      "return_rate_pct": 21.15
+    }
+  ],
+  "customer_concentration": [
+    {
+      "spend_decile": 1,
+      "customer_count": 80,
+      "decile_total_spend": 1058285.64,
+      "decile_total_profit": 295843.53,
+      "spend_pct_of_total": 21.92
+    },
+    {
+      "spend_decile": 2,
+      "customer_count": 80,
+      "decile_total_spend": 776566.8,
+      "decile_total_profit": 206782.68,
+      "spend_pct_of_total": 16.08
+    },
+    {
+      "spend_decile": 3,
+      "customer_count": 80,
+      "decile_total_spend": 656656.42,
+      "decile_total_profit": 162693.99,
+      "spend_pct_of_total": 13.6
+    },
+    {
+      "spend_decile": 4,
+      "customer_count": 80,
+      "decile_total_spend": 547327.42,
+      "decile_total_profit": 144060.21,
+      "spend_pct_of_total": 11.34
+    },
+    {
+      "spend_decile": 5,
+      "customer_count": 80,
+      "decile_total_spend": 471049.17,
+      "decile_total_profit": 104638.77,
+      "spend_pct_of_total": 9.76
+    },
+    {
+      "spend_decile": 6,
+      "customer_count": 80,
+      "decile_total_spend": 409194.16,
+      "decile_total_profit": 93797.03,
+      "spend_pct_of_total": 8.47
+    },
+    {
+      "spend_decile": 7,
+      "customer_count": 80,
+      "decile_total_spend": 346430.21,
+      "decile_total_profit": 69150.03,
+      "spend_pct_of_total": 7.18
+    },
+    {
+      "spend_decile": 8,
+      "customer_count": 79,
+      "decile_total_spend": 275839.43,
+      "decile_total_profit": 59995.7,
+      "spend_pct_of_total": 5.71
+    },
+    {
+      "spend_decile": 9,
+      "customer_count": 79,
+      "decile_total_spend": 196922.67,
+      "decile_total_profit": 32839.8,
+      "spend_pct_of_total": 4.08
+    },
+    {
+      "spend_decile": 10,
+      "customer_count": 79,
+      "decile_total_spend": 90021.01,
+      "decile_total_profit": -639.58,
+      "spend_pct_of_total": 1.86
+    }
+  ],
+  "profit_leakage": [
+    {
+      "category": "Electronics",
+      "gross_revenue": 3231258.67,
+      "revenue_lost_to_discounts": 186087.79,
+      "revenue_lost_to_returns": 236989.59,
+      "total_shipping_costs": 25238.96,
+      "actual_net_profit": 1022265.91,
+      "gross_to_net_yield_pct": 31.64
+    },
+    {
+      "category": "Furniture",
+      "gross_revenue": 2176592.24,
+      "revenue_lost_to_discounts": 245250.59,
+      "revenue_lost_to_returns": 288499.35,
+      "total_shipping_costs": 23239.56,
+      "actual_net_profit": -50057.18,
+      "gross_to_net_yield_pct": -2.3
+    },
+    {
+      "category": "Office Supplies",
+      "gross_revenue": 456223.39,
+      "revenue_lost_to_discounts": 53984.69,
+      "revenue_lost_to_returns": 24972.21,
+      "total_shipping_costs": 19870.28,
+      "actual_net_profit": 196953.43,
+      "gross_to_net_yield_pct": 43.17
+    }
+  ],
+  "top_winners": [
+    {
+      "category": "Electronics",
+      "subcategory": "Phones",
+      "sales": 827028.58,
+      "profit": 297828.95,
+      "margin_pct": 36.01
+    },
+    {
+      "category": "Electronics",
+      "subcategory": "Printers",
+      "sales": 724383.09,
+      "profit": 250772.71,
+      "margin_pct": 34.62
+    },
+    {
+      "category": "Electronics",
+      "subcategory": "Accessories",
+      "sales": 678031.68,
+      "profit": 250109.12,
+      "margin_pct": 36.89
+    },
+    {
+      "category": "Electronics",
+      "subcategory": "Laptops",
+      "sales": 578739.16,
+      "profit": 223555.13,
+      "margin_pct": 38.63
+    },
+    {
+      "category": "Office Supplies",
+      "subcategory": "Binders",
+      "sales": 77591.02,
+      "profit": 40512.67,
+      "margin_pct": 52.21
+    }
+  ],
+  "top_drainers": [
+    {
+      "category": "Furniture",
+      "subcategory": "Chairs",
+      "sales": 296768.17,
+      "profit": -18921.73,
+      "margin_pct": -6.38
+    },
+    {
+      "category": "Furniture",
+      "subcategory": "Tables",
+      "sales": 460217.81,
+      "profit": -18409.78,
+      "margin_pct": -4.0
+    },
+    {
+      "category": "Furniture",
+      "subcategory": "Bookcases",
+      "sales": 410024.41,
+      "profit": -10573.98,
+      "margin_pct": -2.58
+    },
+    {
+      "category": "Furniture",
+      "subcategory": "Furnishings",
+      "sales": 475832.57,
+      "profit": -2151.69,
+      "margin_pct": -0.45
+    },
+    {
+      "category": "Office Supplies",
+      "subcategory": "Fasteners",
+      "sales": 65290.33,
+      "profit": 38610.7,
+      "margin_pct": 59.14
+    }
+  ],
+  "statistical_insight": {
+    "discount_margin_correlation": -0.5611,
+    "discount_tipping_point_pct": 25.0,
+    "p_value": 0.0
+  }
+}

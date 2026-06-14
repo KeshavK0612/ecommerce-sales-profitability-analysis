@@ -1,0 +1,801 @@
+customer_id,name,segment,region,signup_date
+CUST-00001,Patricia Smith,Home Office,West,2023-03-13
+CUST-00002,Patricia Moore,Consumer,East,2023-01-16
+CUST-00003,John Miller,Consumer,East,2023-10-15
+CUST-00004,Michael Moore,Corporate,Central,2024-02-19
+CUST-00005,James Garcia,Home Office,Central,2023-03-21
+CUST-00006,Michael Hernandez,Consumer,East,2023-07-03
+CUST-00007,Barbara Martin,Corporate,South,2023-10-02
+CUST-00008,Patricia Gonzalez,Consumer,Central,2023-10-23
+CUST-00009,Michael Williams,Consumer,Central,2023-02-10
+CUST-00010,Elizabeth Brown,Corporate,Central,2023-03-25
+CUST-00011,Barbara Lopez,Consumer,East,2023-11-08
+CUST-00012,Jennifer Moore,Home Office,South,2023-07-14
+CUST-00013,William Moore,Consumer,East,2023-04-28
+CUST-00014,Mary Hernandez,Corporate,West,2024-04-12
+CUST-00015,Charles Hernandez,Consumer,South,2024-03-28
+CUST-00016,Joseph Jones,Corporate,Central,2024-01-18
+CUST-00017,Charles Wilson,Home Office,West,2023-03-12
+CUST-00018,Thomas Thomas,Consumer,East,2023-03-20
+CUST-00019,Jennifer Wilson,Home Office,South,2023-11-02
+CUST-00020,Joseph Taylor,Corporate,East,2023-12-15
+CUST-00021,Patricia Moore,Corporate,Central,2023-02-27
+CUST-00022,Linda Wilson,Consumer,Central,2024-05-12
+CUST-00023,Thomas Garcia,Home Office,Central,2024-03-06
+CUST-00024,Thomas Martin,Consumer,West,2023-10-04
+CUST-00025,Thomas Smith,Home Office,East,2023-02-27
+CUST-00026,Barbara Martinez,Consumer,East,2023-02-13
+CUST-00027,Jessica Williams,Home Office,West,2023-12-04
+CUST-00028,Jessica Moore,Consumer,South,2024-05-08
+CUST-00029,Michael Moore,Home Office,Central,2023-07-24
+CUST-00030,Barbara Anderson,Home Office,West,2023-04-26
+CUST-00031,John Hernandez,Consumer,West,2023-10-29
+CUST-00032,Elizabeth Smith,Consumer,East,2023-04-28
+CUST-00033,John Johnson,Corporate,West,2023-05-23
+CUST-00034,Jessica Miller,Home Office,South,2023-05-05
+CUST-00035,Jessica Wilson,Consumer,South,2023-07-01
+CUST-00036,Susan Wilson,Corporate,East,2023-12-11
+CUST-00037,Patricia Johnson,Corporate,East,2023-05-08
+CUST-00038,Michael Miller,Home Office,South,2023-04-04
+CUST-00039,William Anderson,Consumer,East,2023-08-15
+CUST-00040,Sarah Brown,Consumer,East,2024-05-11
+CUST-00041,John Davis,Consumer,South,2023-04-20
+CUST-00042,Richard Johnson,Consumer,South,2023-05-16
+CUST-00043,Joseph Martinez,Corporate,South,2023-03-21
+CUST-00044,Michael Martinez,Consumer,East,2024-01-18
+CUST-00045,David Johnson,Consumer,West,2023-01-30
+CUST-00046,Thomas Williams,Consumer,East,2023-12-12
+CUST-00047,Elizabeth Gonzalez,Consumer,West,2023-10-24
+CUST-00048,Karen Johnson,Home Office,Central,2024-04-23
+CUST-00049,William Miller,Home Office,West,2023-05-16
+CUST-00050,Richard Jones,Home Office,South,2023-06-11
+CUST-00051,John Smith,Corporate,East,2023-02-07
+CUST-00052,Sarah Miller,Home Office,Central,2024-03-27
+CUST-00053,John Davis,Corporate,South,2024-03-02
+CUST-00054,Sarah Martinez,Home Office,East,2023-12-08
+CUST-00055,Sarah Martinez,Home Office,West,2023-05-16
+CUST-00056,Patricia Brown,Home Office,Central,2023-05-25
+CUST-00057,Karen Miller,Home Office,Central,2023-09-16
+CUST-00058,Jessica Rodriguez,Consumer,South,2024-02-29
+CUST-00059,William Johnson,Consumer,West,2023-11-23
+CUST-00060,William Garcia,Home Office,South,2023-10-15
+CUST-00061,James Brown,Consumer,West,2023-10-07
+CUST-00062,Mary Lopez,Home Office,South,2023-03-07
+CUST-00063,Mary Martinez,Corporate,East,2024-04-05
+CUST-00064,Barbara Miller,Home Office,East,2023-07-01
+CUST-00065,Sarah Wilson,Home Office,West,2024-03-18
+CUST-00066,Jennifer Garcia,Corporate,Central,2024-02-05
+CUST-00067,Susan Davis,Corporate,East,2023-07-15
+CUST-00068,Mary Thomas,Consumer,South,2023-06-29
+CUST-00069,Linda Davis,Consumer,West,2023-07-24
+CUST-00070,David Rodriguez,Consumer,Central,2023-06-29
+CUST-00071,Thomas Gonzalez,Home Office,Central,2024-04-25
+CUST-00072,James Brown,Corporate,Central,2023-01-20
+CUST-00073,Patricia Martin,Corporate,Central,2023-08-12
+CUST-00074,Karen Taylor,Consumer,West,2023-05-11
+CUST-00075,Mary Wilson,Consumer,West,2023-07-06
+CUST-00076,Susan Williams,Home Office,Central,2023-12-06
+CUST-00077,Patricia Martinez,Home Office,South,2023-06-17
+CUST-00078,Richard Martinez,Home Office,South,2023-12-07
+CUST-00079,Richard Garcia,Home Office,South,2023-10-08
+CUST-00080,James Martinez,Corporate,Central,2023-08-27
+CUST-00081,Joseph Anderson,Home Office,South,2024-02-11
+CUST-00082,Jennifer Williams,Corporate,Central,2023-02-17
+CUST-00083,Elizabeth Martinez,Consumer,West,2023-01-13
+CUST-00084,Mary Davis,Corporate,East,2023-08-22
+CUST-00085,Susan Jackson,Consumer,South,2023-09-11
+CUST-00086,Richard Davis,Consumer,East,2024-04-02
+CUST-00087,Patricia Wilson,Consumer,South,2023-01-26
+CUST-00088,Sarah Davis,Consumer,South,2023-12-08
+CUST-00089,Thomas Moore,Home Office,South,2023-11-10
+CUST-00090,Thomas Wilson,Home Office,West,2024-01-16
+CUST-00091,Jessica Anderson,Corporate,Central,2024-01-28
+CUST-00092,Thomas Thomas,Home Office,South,2023-02-09
+CUST-00093,Linda Davis,Corporate,East,2023-03-12
+CUST-00094,Robert Davis,Corporate,West,2023-02-02
+CUST-00095,Susan Wilson,Corporate,South,2023-02-01
+CUST-00096,Michael Wilson,Corporate,East,2024-03-14
+CUST-00097,Charles Gonzalez,Corporate,Central,2023-06-30
+CUST-00098,Linda Gonzalez,Corporate,West,2023-09-07
+CUST-00099,Elizabeth Rodriguez,Corporate,South,2023-06-22
+CUST-00100,Richard Garcia,Corporate,East,2024-04-09
+CUST-00101,Richard Jackson,Home Office,East,2023-11-26
+CUST-00102,Susan Jones,Corporate,Central,2023-07-14
+CUST-00103,David Miller,Corporate,South,2023-05-23
+CUST-00104,Susan Rodriguez,Consumer,East,2024-05-02
+CUST-00105,Barbara Davis,Home Office,East,2024-01-22
+CUST-00106,James Davis,Consumer,West,2023-05-03
+CUST-00107,Robert Thomas,Home Office,West,2023-08-27
+CUST-00108,William Lopez,Consumer,East,2024-02-03
+CUST-00109,Jennifer Martinez,Consumer,Central,2023-10-22
+CUST-00110,Richard Gonzalez,Home Office,West,2023-02-22
+CUST-00111,Linda Martin,Consumer,East,2023-06-27
+CUST-00112,Sarah Wilson,Home Office,Central,2023-01-07
+CUST-00113,Susan Thomas,Consumer,Central,2023-11-22
+CUST-00114,Joseph Jones,Corporate,Central,2023-11-12
+CUST-00115,Sarah Thomas,Corporate,Central,2023-06-15
+CUST-00116,Elizabeth Williams,Corporate,West,2024-01-20
+CUST-00117,Joseph Jackson,Home Office,Central,2023-01-15
+CUST-00118,Jessica Hernandez,Consumer,Central,2024-02-13
+CUST-00119,William Hernandez,Corporate,Central,2023-10-12
+CUST-00120,James Taylor,Consumer,South,2023-09-08
+CUST-00121,Sarah Davis,Home Office,South,2023-08-18
+CUST-00122,James Williams,Corporate,West,2023-06-06
+CUST-00123,Charles Lopez,Corporate,Central,2023-08-06
+CUST-00124,Sarah Hernandez,Corporate,Central,2023-06-06
+CUST-00125,William Davis,Consumer,Central,2023-03-03
+CUST-00126,Sarah Garcia,Consumer,South,2023-05-22
+CUST-00127,Charles Taylor,Home Office,East,2024-03-02
+CUST-00128,Michael Martinez,Consumer,Central,2023-01-08
+CUST-00129,Sarah Jones,Corporate,East,2023-10-11
+CUST-00130,Linda Jones,Home Office,South,2023-02-22
+CUST-00131,James Jackson,Corporate,South,2023-06-24
+CUST-00132,Jennifer Johnson,Corporate,South,2023-02-28
+CUST-00133,John Gonzalez,Corporate,East,2023-03-19
+CUST-00134,Robert Jackson,Corporate,West,2023-03-02
+CUST-00135,Sarah Wilson,Home Office,West,2024-02-02
+CUST-00136,Thomas Gonzalez,Corporate,Central,2024-03-16
+CUST-00137,Charles Wilson,Corporate,East,2023-11-09
+CUST-00138,Patricia Miller,Home Office,East,2023-03-22
+CUST-00139,Elizabeth Garcia,Home Office,East,2023-07-29
+CUST-00140,Joseph Martin,Corporate,West,2023-05-28
+CUST-00141,Linda Anderson,Consumer,Central,2024-02-08
+CUST-00142,Charles Miller,Corporate,West,2023-11-28
+CUST-00143,Robert Rodriguez,Consumer,West,2024-02-10
+CUST-00144,Linda Martin,Home Office,Central,2023-08-13
+CUST-00145,Patricia Anderson,Home Office,South,2024-04-27
+CUST-00146,William Taylor,Home Office,East,2023-11-03
+CUST-00147,Mary Wilson,Home Office,Central,2023-01-14
+CUST-00148,John Davis,Home Office,East,2024-01-27
+CUST-00149,William Jackson,Consumer,West,2023-08-29
+CUST-00150,Thomas Anderson,Corporate,South,2023-11-22
+CUST-00151,Jessica Williams,Corporate,Central,2023-06-14
+CUST-00152,Patricia Garcia,Corporate,South,2023-05-28
+CUST-00153,Richard Moore,Consumer,Central,2023-05-10
+CUST-00154,David Brown,Corporate,East,2023-12-03
+CUST-00155,Sarah Anderson,Corporate,Central,2023-11-15
+CUST-00156,Jessica Anderson,Consumer,West,2024-04-19
+CUST-00157,Linda Anderson,Home Office,East,2024-05-13
+CUST-00158,Karen Davis,Home Office,East,2023-10-10
+CUST-00159,Susan Williams,Consumer,East,2023-08-25
+CUST-00160,Patricia Jones,Corporate,Central,2023-09-18
+CUST-00161,William Wilson,Corporate,West,2023-08-22
+CUST-00162,Sarah Jones,Corporate,West,2024-03-18
+CUST-00163,John Rodriguez,Corporate,Central,2024-02-25
+CUST-00164,James Martinez,Home Office,South,2024-03-19
+CUST-00165,Robert Anderson,Home Office,Central,2023-10-10
+CUST-00166,Sarah Gonzalez,Corporate,West,2023-12-24
+CUST-00167,Elizabeth Jackson,Corporate,South,2023-01-23
+CUST-00168,David Thomas,Home Office,South,2023-07-17
+CUST-00169,Robert Thomas,Consumer,Central,2024-03-21
+CUST-00170,Patricia Anderson,Consumer,South,2023-01-08
+CUST-00171,Robert Wilson,Home Office,East,2023-08-29
+CUST-00172,William Hernandez,Home Office,East,2024-03-12
+CUST-00173,David Moore,Corporate,South,2024-03-22
+CUST-00174,Sarah Johnson,Home Office,Central,2023-04-27
+CUST-00175,John Wilson,Consumer,East,2023-08-16
+CUST-00176,Jennifer Martinez,Consumer,East,2023-05-31
+CUST-00177,Barbara Lopez,Corporate,South,2023-10-17
+CUST-00178,Jennifer Garcia,Consumer,South,2023-11-14
+CUST-00179,Elizabeth Thomas,Home Office,South,2023-11-23
+CUST-00180,William Anderson,Corporate,South,2024-04-06
+CUST-00181,Linda Moore,Consumer,Central,2023-10-28
+CUST-00182,Linda Wilson,Home Office,Central,2023-04-12
+CUST-00183,Richard Thomas,Consumer,Central,2023-10-22
+CUST-00184,Linda Martinez,Consumer,South,2023-05-21
+CUST-00185,James Jackson,Home Office,East,2024-04-11
+CUST-00186,Karen Thomas,Corporate,West,2023-11-07
+CUST-00187,Barbara Davis,Home Office,Central,2023-12-14
+CUST-00188,Robert Brown,Home Office,Central,2024-02-08
+CUST-00189,Joseph Johnson,Home Office,West,2023-02-16
+CUST-00190,Linda Hernandez,Home Office,West,2023-03-09
+CUST-00191,Sarah Lopez,Home Office,Central,2024-03-01
+CUST-00192,Jennifer Rodriguez,Corporate,Central,2024-01-18
+CUST-00193,David Brown,Corporate,West,2024-01-22
+CUST-00194,Elizabeth Gonzalez,Home Office,South,2023-01-08
+CUST-00195,William Moore,Consumer,Central,2023-10-27
+CUST-00196,Richard Lopez,Consumer,South,2023-01-13
+CUST-00197,Karen Moore,Corporate,West,2023-11-28
+CUST-00198,John Anderson,Home Office,South,2023-03-01
+CUST-00199,Robert Johnson,Consumer,South,2023-03-01
+CUST-00200,Patricia Davis,Home Office,South,2023-07-09
+CUST-00201,Sarah Wilson,Home Office,West,2024-03-29
+CUST-00202,Susan Brown,Corporate,Central,2023-01-17
+CUST-00203,Barbara Miller,Corporate,West,2024-03-13
+CUST-00204,Barbara Brown,Home Office,Central,2023-02-01
+CUST-00205,Richard Rodriguez,Consumer,South,2023-02-16
+CUST-00206,Michael Martin,Consumer,Central,2023-05-05
+CUST-00207,Robert Jackson,Consumer,West,2023-10-28
+CUST-00208,Michael Davis,Corporate,East,2023-05-22
+CUST-00209,Robert Jones,Home Office,West,2023-02-26
+CUST-00210,James Jones,Consumer,West,2023-10-29
+CUST-00211,David Smith,Consumer,West,2024-01-15
+CUST-00212,Susan Taylor,Consumer,South,2023-08-18
+CUST-00213,Barbara Taylor,Home Office,West,2024-04-29
+CUST-00214,Karen Johnson,Home Office,Central,2023-08-23
+CUST-00215,James Johnson,Corporate,South,2023-12-18
+CUST-00216,Patricia Thomas,Home Office,East,2024-04-05
+CUST-00217,John Hernandez,Home Office,West,2023-05-21
+CUST-00218,Karen Jackson,Home Office,South,2023-11-02
+CUST-00219,Thomas Martinez,Corporate,South,2023-02-20
+CUST-00220,Patricia Moore,Home Office,South,2023-08-20
+CUST-00221,Elizabeth Wilson,Corporate,South,2023-08-01
+CUST-00222,Patricia Hernandez,Corporate,Central,2023-07-11
+CUST-00223,Robert Thomas,Consumer,East,2023-02-17
+CUST-00224,Susan Brown,Home Office,West,2023-10-12
+CUST-00225,Mary Jackson,Home Office,East,2023-07-30
+CUST-00226,Barbara Wilson,Home Office,Central,2023-11-04
+CUST-00227,Linda Lopez,Consumer,West,2023-03-21
+CUST-00228,Jessica Davis,Consumer,Central,2023-02-28
+CUST-00229,William Jackson,Consumer,East,2023-11-08
+CUST-00230,William Smith,Consumer,Central,2024-04-16
+CUST-00231,David Lopez,Consumer,West,2023-10-17
+CUST-00232,Richard Williams,Consumer,East,2023-02-16
+CUST-00233,Thomas Miller,Corporate,Central,2023-03-22
+CUST-00234,Barbara Martinez,Home Office,East,2024-03-28
+CUST-00235,Mary Jones,Consumer,East,2023-12-12
+CUST-00236,John Rodriguez,Corporate,South,2023-11-07
+CUST-00237,Joseph Wilson,Corporate,East,2023-06-26
+CUST-00238,Susan Brown,Corporate,South,2023-09-27
+CUST-00239,Linda Johnson,Consumer,East,2023-01-04
+CUST-00240,Michael Martinez,Consumer,Central,2023-05-29
+CUST-00241,David Brown,Consumer,South,2023-03-31
+CUST-00242,Robert Gonzalez,Home Office,Central,2023-02-06
+CUST-00243,Richard Johnson,Corporate,East,2024-03-17
+CUST-00244,David Jackson,Corporate,South,2023-05-29
+CUST-00245,Patricia Gonzalez,Consumer,West,2024-02-15
+CUST-00246,Karen Anderson,Home Office,East,2023-08-12
+CUST-00247,Patricia Davis,Corporate,East,2023-07-22
+CUST-00248,Linda Hernandez,Consumer,West,2023-02-09
+CUST-00249,Thomas Brown,Home Office,Central,2023-06-29
+CUST-00250,Robert Davis,Consumer,West,2023-03-30
+CUST-00251,Karen Jones,Home Office,South,2023-08-26
+CUST-00252,Charles Jackson,Corporate,Central,2024-03-18
+CUST-00253,David Jones,Corporate,South,2023-11-20
+CUST-00254,Linda Rodriguez,Home Office,East,2023-06-08
+CUST-00255,Joseph Anderson,Consumer,Central,2023-02-09
+CUST-00256,John Martin,Home Office,South,2023-10-25
+CUST-00257,Sarah Johnson,Corporate,West,2023-06-14
+CUST-00258,Karen Thomas,Home Office,East,2023-08-19
+CUST-00259,Patricia Hernandez,Home Office,West,2023-01-21
+CUST-00260,Elizabeth Anderson,Corporate,West,2023-07-06
+CUST-00261,Barbara Martinez,Corporate,Central,2023-12-14
+CUST-00262,Karen Johnson,Home Office,East,2023-06-18
+CUST-00263,Patricia Moore,Home Office,Central,2024-01-06
+CUST-00264,Karen Jones,Corporate,West,2024-04-14
+CUST-00265,Barbara Martinez,Home Office,South,2023-03-08
+CUST-00266,Karen Williams,Corporate,Central,2024-02-21
+CUST-00267,Robert Taylor,Consumer,South,2023-09-18
+CUST-00268,Barbara Smith,Corporate,West,2023-06-24
+CUST-00269,Jessica Miller,Consumer,West,2023-02-09
+CUST-00270,Linda Brown,Home Office,East,2023-12-05
+CUST-00271,David Martin,Consumer,West,2023-03-25
+CUST-00272,Jennifer Martin,Consumer,East,2023-07-30
+CUST-00273,Barbara Davis,Corporate,South,2023-04-30
+CUST-00274,Sarah Davis,Corporate,South,2024-04-07
+CUST-00275,Michael Lopez,Home Office,South,2023-08-25
+CUST-00276,Linda Gonzalez,Home Office,West,2024-02-23
+CUST-00277,Michael Martin,Consumer,East,2023-11-25
+CUST-00278,Jessica Lopez,Home Office,East,2023-05-26
+CUST-00279,John Garcia,Corporate,West,2024-03-01
+CUST-00280,Susan Williams,Consumer,Central,2024-04-21
+CUST-00281,James Wilson,Consumer,Central,2023-05-01
+CUST-00282,Richard Williams,Corporate,Central,2024-04-21
+CUST-00283,Patricia Hernandez,Consumer,Central,2024-04-14
+CUST-00284,Jessica Jones,Home Office,East,2024-04-08
+CUST-00285,John Smith,Corporate,West,2023-10-08
+CUST-00286,Karen Taylor,Corporate,Central,2023-05-02
+CUST-00287,Linda Brown,Consumer,South,2023-02-02
+CUST-00288,Patricia Thomas,Home Office,West,2024-01-03
+CUST-00289,Robert Martinez,Corporate,Central,2023-06-30
+CUST-00290,Elizabeth Jackson,Corporate,East,2023-09-26
+CUST-00291,Barbara Williams,Home Office,East,2023-07-19
+CUST-00292,Jessica Johnson,Home Office,Central,2023-05-10
+CUST-00293,James Lopez,Consumer,East,2024-01-31
+CUST-00294,Charles Hernandez,Consumer,Central,2024-02-21
+CUST-00295,Jennifer Anderson,Home Office,West,2024-02-20
+CUST-00296,Robert Williams,Home Office,South,2023-01-19
+CUST-00297,Linda Miller,Consumer,East,2023-06-11
+CUST-00298,Linda Taylor,Corporate,South,2023-05-10
+CUST-00299,Mary Miller,Corporate,East,2024-03-19
+CUST-00300,David Rodriguez,Consumer,South,2024-03-31
+CUST-00301,Richard Anderson,Corporate,West,2023-09-12
+CUST-00302,Jessica Lopez,Home Office,East,2024-01-08
+CUST-00303,Susan Williams,Corporate,West,2023-10-07
+CUST-00304,Linda Hernandez,Consumer,Central,2023-06-06
+CUST-00305,Joseph Martin,Home Office,South,2023-06-29
+CUST-00306,Joseph Johnson,Home Office,Central,2023-11-11
+CUST-00307,Susan Rodriguez,Home Office,East,2023-02-08
+CUST-00308,Richard Lopez,Home Office,West,2024-05-02
+CUST-00309,James Jones,Home Office,South,2023-01-18
+CUST-00310,Robert Williams,Consumer,Central,2023-07-05
+CUST-00311,Richard Jackson,Consumer,South,2024-04-30
+CUST-00312,Barbara Lopez,Corporate,West,2023-09-29
+CUST-00313,Barbara Gonzalez,Corporate,West,2024-05-06
+CUST-00314,Patricia Smith,Home Office,South,2024-04-12
+CUST-00315,Sarah Brown,Corporate,South,2023-04-20
+CUST-00316,Karen Martinez,Home Office,South,2023-04-13
+CUST-00317,Patricia Jones,Consumer,South,2023-02-14
+CUST-00318,David Lopez,Home Office,Central,2024-04-01
+CUST-00319,Linda Garcia,Home Office,West,2024-02-11
+CUST-00320,Barbara Taylor,Consumer,West,2024-02-10
+CUST-00321,Robert Davis,Corporate,Central,2023-08-28
+CUST-00322,Sarah Jones,Home Office,East,2023-06-08
+CUST-00323,Richard Thomas,Home Office,South,2024-02-26
+CUST-00324,Charles Williams,Consumer,East,2023-08-19
+CUST-00325,Joseph Taylor,Corporate,West,2024-01-29
+CUST-00326,Robert Wilson,Home Office,East,2024-03-01
+CUST-00327,Patricia Taylor,Consumer,West,2023-06-15
+CUST-00328,Elizabeth Lopez,Home Office,East,2023-05-09
+CUST-00329,Michael Moore,Corporate,Central,2023-11-11
+CUST-00330,Sarah Williams,Home Office,West,2023-03-29
+CUST-00331,Karen Martin,Corporate,East,2024-02-27
+CUST-00332,James Williams,Consumer,Central,2023-11-30
+CUST-00333,Michael Jackson,Corporate,East,2023-09-12
+CUST-00334,Sarah Martinez,Home Office,South,2023-05-06
+CUST-00335,Richard Martinez,Corporate,East,2023-03-22
+CUST-00336,Joseph Wilson,Corporate,Central,2023-11-07
+CUST-00337,Robert Hernandez,Home Office,Central,2024-05-14
+CUST-00338,Richard Jones,Corporate,East,2023-06-13
+CUST-00339,Elizabeth Anderson,Consumer,West,2023-03-14
+CUST-00340,Patricia Johnson,Corporate,South,2023-05-08
+CUST-00341,Jennifer Hernandez,Home Office,West,2024-01-26
+CUST-00342,Jennifer Thomas,Home Office,Central,2023-09-12
+CUST-00343,James Williams,Corporate,West,2023-04-21
+CUST-00344,Charles Lopez,Consumer,South,2023-11-02
+CUST-00345,Jessica Martinez,Home Office,Central,2023-02-25
+CUST-00346,Susan Jones,Corporate,South,2023-07-07
+CUST-00347,Mary Gonzalez,Consumer,West,2023-07-05
+CUST-00348,Sarah Martinez,Consumer,South,2024-01-27
+CUST-00349,Sarah Rodriguez,Home Office,East,2023-03-07
+CUST-00350,Patricia Gonzalez,Corporate,Central,2023-10-13
+CUST-00351,Barbara Jones,Consumer,South,2023-09-14
+CUST-00352,Mary Johnson,Consumer,Central,2024-02-16
+CUST-00353,Jessica Taylor,Corporate,West,2023-06-17
+CUST-00354,Karen Hernandez,Consumer,Central,2023-10-31
+CUST-00355,David Taylor,Home Office,Central,2023-09-01
+CUST-00356,James Lopez,Corporate,South,2023-10-26
+CUST-00357,Linda Smith,Home Office,West,2024-01-05
+CUST-00358,Mary Jackson,Corporate,South,2023-03-17
+CUST-00359,Elizabeth Johnson,Home Office,East,2023-04-08
+CUST-00360,James Anderson,Corporate,South,2023-12-20
+CUST-00361,Michael Wilson,Home Office,South,2024-03-22
+CUST-00362,Mary Jones,Home Office,Central,2023-12-06
+CUST-00363,Jessica Taylor,Corporate,West,2023-08-24
+CUST-00364,Sarah Hernandez,Home Office,Central,2023-11-09
+CUST-00365,Jessica Miller,Consumer,Central,2023-04-26
+CUST-00366,Linda Martinez,Home Office,South,2023-06-12
+CUST-00367,Jessica Lopez,Home Office,Central,2023-05-28
+CUST-00368,Patricia Jackson,Home Office,South,2024-02-24
+CUST-00369,Barbara Jones,Corporate,East,2023-06-27
+CUST-00370,Joseph Rodriguez,Home Office,West,2024-02-28
+CUST-00371,Sarah Rodriguez,Home Office,West,2023-02-25
+CUST-00372,Karen Jackson,Consumer,West,2023-11-23
+CUST-00373,Elizabeth Johnson,Consumer,South,2023-02-21
+CUST-00374,Robert Smith,Home Office,West,2023-07-28
+CUST-00375,Jessica Thomas,Home Office,Central,2023-06-14
+CUST-00376,Linda Johnson,Consumer,West,2023-10-01
+CUST-00377,Mary Garcia,Corporate,West,2024-04-23
+CUST-00378,Mary Gonzalez,Corporate,Central,2024-03-24
+CUST-00379,Mary Smith,Corporate,East,2024-04-20
+CUST-00380,David Martinez,Corporate,South,2024-03-31
+CUST-00381,Robert Taylor,Corporate,East,2023-06-19
+CUST-00382,Jennifer Anderson,Home Office,West,2023-01-08
+CUST-00383,David Martinez,Home Office,West,2023-03-31
+CUST-00384,Karen Gonzalez,Corporate,East,2023-07-25
+CUST-00385,Patricia Garcia,Consumer,West,2023-01-04
+CUST-00386,William Gonzalez,Consumer,Central,2024-05-03
+CUST-00387,David Martinez,Home Office,East,2023-05-14
+CUST-00388,Barbara Davis,Consumer,South,2023-06-07
+CUST-00389,Jennifer Gonzalez,Home Office,Central,2023-12-20
+CUST-00390,Patricia Martinez,Corporate,West,2024-05-05
+CUST-00391,Robert Thomas,Consumer,Central,2023-08-01
+CUST-00392,Sarah Thomas,Home Office,West,2024-01-26
+CUST-00393,Elizabeth Martin,Consumer,Central,2023-02-09
+CUST-00394,Charles Brown,Consumer,West,2023-10-21
+CUST-00395,Sarah Jones,Consumer,South,2023-03-01
+CUST-00396,Michael Jackson,Corporate,South,2024-02-19
+CUST-00397,Mary Anderson,Consumer,South,2023-10-16
+CUST-00398,Mary Moore,Corporate,Central,2024-01-06
+CUST-00399,James Gonzalez,Corporate,West,2023-10-24
+CUST-00400,John Johnson,Corporate,East,2023-10-05
+CUST-00401,Mary Williams,Corporate,South,2023-04-03
+CUST-00402,Robert Wilson,Corporate,South,2023-08-18
+CUST-00403,Richard Gonzalez,Consumer,West,2023-12-01
+CUST-00404,Barbara Brown,Consumer,South,2023-09-28
+CUST-00405,Robert Davis,Consumer,Central,2023-08-26
+CUST-00406,Sarah Wilson,Home Office,West,2023-05-07
+CUST-00407,Joseph Lopez,Consumer,East,2023-01-17
+CUST-00408,Susan Martin,Consumer,East,2023-02-21
+CUST-00409,Karen Johnson,Corporate,East,2023-05-06
+CUST-00410,Mary Gonzalez,Corporate,West,2024-01-22
+CUST-00411,Mary Jones,Home Office,West,2024-02-22
+CUST-00412,Charles Hernandez,Home Office,Central,2023-05-02
+CUST-00413,Linda Jones,Home Office,South,2023-06-03
+CUST-00414,William Johnson,Home Office,West,2023-11-17
+CUST-00415,Susan Moore,Corporate,Central,2024-04-27
+CUST-00416,Richard Taylor,Corporate,South,2023-03-18
+CUST-00417,Linda Gonzalez,Consumer,South,2023-05-04
+CUST-00418,Elizabeth Martinez,Home Office,South,2024-04-13
+CUST-00419,Mary Moore,Corporate,West,2023-07-18
+CUST-00420,Elizabeth Rodriguez,Consumer,East,2024-04-17
+CUST-00421,Joseph Lopez,Consumer,West,2023-01-27
+CUST-00422,William Gonzalez,Home Office,East,2024-03-23
+CUST-00423,John Miller,Home Office,West,2023-09-03
+CUST-00424,Michael Hernandez,Corporate,East,2023-04-19
+CUST-00425,Michael Brown,Home Office,South,2024-04-13
+CUST-00426,Elizabeth Martin,Home Office,West,2023-10-10
+CUST-00427,David Martinez,Corporate,Central,2023-06-07
+CUST-00428,William Lopez,Home Office,South,2023-02-20
+CUST-00429,Jessica Hernandez,Consumer,South,2023-01-24
+CUST-00430,Charles Davis,Home Office,Central,2023-10-11
+CUST-00431,Charles Jackson,Home Office,West,2023-04-11
+CUST-00432,David Davis,Corporate,West,2023-09-13
+CUST-00433,Sarah Hernandez,Corporate,South,2024-05-09
+CUST-00434,Jessica Anderson,Consumer,Central,2023-03-28
+CUST-00435,Robert Moore,Corporate,East,2023-09-26
+CUST-00436,Mary Williams,Home Office,East,2023-07-31
+CUST-00437,Robert Davis,Consumer,East,2023-04-22
+CUST-00438,Thomas Anderson,Corporate,South,2023-12-04
+CUST-00439,Jessica Smith,Consumer,South,2023-01-07
+CUST-00440,James Taylor,Home Office,Central,2023-01-09
+CUST-00441,Thomas Wilson,Consumer,East,2023-09-26
+CUST-00442,Robert Davis,Consumer,Central,2024-02-22
+CUST-00443,Barbara Rodriguez,Corporate,South,2023-08-24
+CUST-00444,Charles Davis,Home Office,East,2023-12-01
+CUST-00445,Mary Williams,Corporate,South,2023-01-29
+CUST-00446,James Garcia,Consumer,South,2023-11-27
+CUST-00447,David Jackson,Consumer,East,2023-04-28
+CUST-00448,Michael Jackson,Corporate,East,2023-12-17
+CUST-00449,William Moore,Home Office,West,2024-04-20
+CUST-00450,David Smith,Consumer,South,2024-04-20
+CUST-00451,John Martinez,Consumer,South,2023-12-13
+CUST-00452,Sarah Hernandez,Corporate,West,2024-02-09
+CUST-00453,John Taylor,Home Office,East,2023-02-20
+CUST-00454,Susan Davis,Consumer,South,2024-05-11
+CUST-00455,David Smith,Home Office,South,2023-09-09
+CUST-00456,Elizabeth Lopez,Home Office,South,2023-04-06
+CUST-00457,Charles Gonzalez,Consumer,Central,2024-02-13
+CUST-00458,Elizabeth Williams,Consumer,South,2023-12-31
+CUST-00459,Robert Gonzalez,Corporate,East,2023-01-03
+CUST-00460,Linda Anderson,Corporate,East,2023-03-09
+CUST-00461,John Garcia,Corporate,South,2023-02-22
+CUST-00462,James Williams,Corporate,Central,2024-03-18
+CUST-00463,Richard Smith,Corporate,East,2024-01-07
+CUST-00464,Sarah Davis,Home Office,South,2023-03-28
+CUST-00465,Robert Rodriguez,Corporate,West,2023-02-02
+CUST-00466,Jennifer Wilson,Corporate,South,2024-02-05
+CUST-00467,John Lopez,Corporate,South,2023-11-01
+CUST-00468,Karen Miller,Corporate,Central,2023-01-04
+CUST-00469,Richard Hernandez,Home Office,Central,2023-08-14
+CUST-00470,David Wilson,Home Office,West,2023-06-03
+CUST-00471,David Martin,Home Office,Central,2023-04-01
+CUST-00472,Richard Hernandez,Corporate,South,2024-05-10
+CUST-00473,Charles Davis,Corporate,South,2023-07-06
+CUST-00474,Patricia Jackson,Consumer,West,2023-12-16
+CUST-00475,Sarah Smith,Home Office,West,2023-08-13
+CUST-00476,Linda Williams,Corporate,West,2023-11-21
+CUST-00477,Linda Davis,Corporate,South,2024-02-09
+CUST-00478,Richard Williams,Corporate,South,2023-10-26
+CUST-00479,Richard Moore,Home Office,South,2023-10-06
+CUST-00480,Mary Lopez,Home Office,East,2023-02-25
+CUST-00481,Elizabeth Lopez,Consumer,East,2023-10-16
+CUST-00482,Richard Hernandez,Corporate,East,2023-05-13
+CUST-00483,Elizabeth Taylor,Home Office,West,2023-08-17
+CUST-00484,Barbara Gonzalez,Corporate,West,2023-06-26
+CUST-00485,James Thomas,Consumer,East,2023-03-01
+CUST-00486,Robert Lopez,Corporate,West,2023-09-24
+CUST-00487,Jessica Lopez,Corporate,South,2023-06-13
+CUST-00488,John Martinez,Consumer,East,2023-01-12
+CUST-00489,David Brown,Home Office,West,2023-09-22
+CUST-00490,Jennifer Moore,Consumer,South,2024-05-05
+CUST-00491,Joseph Davis,Corporate,West,2023-11-24
+CUST-00492,Susan Gonzalez,Consumer,West,2023-08-19
+CUST-00493,Charles Wilson,Corporate,Central,2023-04-20
+CUST-00494,Michael Rodriguez,Home Office,East,2023-10-23
+CUST-00495,Patricia Moore,Consumer,West,2023-08-23
+CUST-00496,Patricia Rodriguez,Home Office,Central,2023-11-02
+CUST-00497,Richard Martin,Corporate,Central,2023-06-30
+CUST-00498,Joseph Martin,Consumer,Central,2024-04-15
+CUST-00499,Karen Jackson,Consumer,Central,2023-03-02
+CUST-00500,Elizabeth Martinez,Consumer,West,2023-09-19
+CUST-00501,Richard Wilson,Home Office,South,2023-08-05
+CUST-00502,Jennifer Thomas,Home Office,West,2023-10-12
+CUST-00503,Jennifer Thomas,Corporate,Central,2024-03-07
+CUST-00504,Joseph Martin,Consumer,East,2023-09-06
+CUST-00505,Robert Miller,Corporate,South,2023-07-29
+CUST-00506,Jessica Wilson,Home Office,South,2023-03-27
+CUST-00507,John Jackson,Consumer,West,2023-05-30
+CUST-00508,Mary Rodriguez,Consumer,West,2024-02-04
+CUST-00509,Joseph Jackson,Home Office,South,2023-10-09
+CUST-00510,Thomas Brown,Home Office,Central,2023-10-05
+CUST-00511,Mary Anderson,Home Office,South,2023-02-22
+CUST-00512,Elizabeth Martinez,Consumer,Central,2024-03-17
+CUST-00513,John Anderson,Consumer,West,2023-04-18
+CUST-00514,Charles Lopez,Home Office,South,2023-03-26
+CUST-00515,Karen Jones,Consumer,East,2023-10-19
+CUST-00516,Barbara Moore,Corporate,West,2023-06-15
+CUST-00517,Linda Martinez,Home Office,East,2023-03-11
+CUST-00518,Susan Johnson,Corporate,West,2023-12-26
+CUST-00519,Robert Davis,Consumer,West,2024-01-25
+CUST-00520,Richard Thomas,Consumer,Central,2023-11-18
+CUST-00521,Susan Gonzalez,Corporate,East,2023-07-26
+CUST-00522,Thomas Rodriguez,Home Office,Central,2023-08-21
+CUST-00523,Jessica Hernandez,Home Office,Central,2024-02-01
+CUST-00524,John Anderson,Home Office,Central,2024-03-11
+CUST-00525,John Moore,Corporate,South,2024-02-27
+CUST-00526,Michael Thomas,Corporate,Central,2023-06-22
+CUST-00527,Sarah Jackson,Consumer,South,2024-02-08
+CUST-00528,David Johnson,Consumer,South,2023-01-09
+CUST-00529,Patricia Garcia,Corporate,South,2023-04-14
+CUST-00530,Robert Martinez,Consumer,Central,2023-02-17
+CUST-00531,Barbara Rodriguez,Consumer,West,2023-01-27
+CUST-00532,Richard Martinez,Home Office,West,2023-08-08
+CUST-00533,John Brown,Consumer,East,2023-03-09
+CUST-00534,Charles Davis,Home Office,East,2023-01-05
+CUST-00535,David Brown,Corporate,South,2023-02-06
+CUST-00536,Elizabeth Gonzalez,Consumer,East,2023-02-22
+CUST-00537,David Lopez,Corporate,West,2023-11-25
+CUST-00538,Robert Williams,Home Office,West,2023-08-14
+CUST-00539,Barbara Miller,Home Office,South,2023-11-12
+CUST-00540,Joseph Miller,Consumer,West,2024-01-21
+CUST-00541,Patricia Jackson,Home Office,South,2023-06-11
+CUST-00542,Robert Davis,Corporate,West,2023-10-11
+CUST-00543,Karen Martin,Home Office,East,2024-03-10
+CUST-00544,Linda Miller,Home Office,West,2024-01-18
+CUST-00545,Richard Martinez,Home Office,West,2023-09-11
+CUST-00546,Richard Brown,Consumer,East,2023-09-28
+CUST-00547,James Lopez,Corporate,South,2023-07-07
+CUST-00548,Sarah Garcia,Corporate,East,2023-01-09
+CUST-00549,Charles Williams,Consumer,East,2024-04-17
+CUST-00550,Mary Gonzalez,Home Office,South,2023-08-05
+CUST-00551,Richard Williams,Home Office,West,2023-05-23
+CUST-00552,John Martinez,Consumer,West,2024-05-13
+CUST-00553,Robert Moore,Corporate,East,2023-06-08
+CUST-00554,Susan Davis,Consumer,South,2023-03-01
+CUST-00555,Joseph Martin,Home Office,West,2023-03-03
+CUST-00556,James Jones,Home Office,Central,2023-09-12
+CUST-00557,Barbara Taylor,Home Office,Central,2023-03-27
+CUST-00558,Barbara Jones,Home Office,Central,2024-01-11
+CUST-00559,Patricia Smith,Corporate,Central,2023-09-26
+CUST-00560,John Rodriguez,Home Office,East,2023-09-12
+CUST-00561,Joseph Taylor,Corporate,West,2023-07-08
+CUST-00562,Jennifer Rodriguez,Consumer,East,2023-04-27
+CUST-00563,Thomas Smith,Consumer,East,2023-05-06
+CUST-00564,Mary Thomas,Corporate,West,2023-04-02
+CUST-00565,Mary Moore,Home Office,South,2023-04-25
+CUST-00566,David Davis,Corporate,Central,2023-05-19
+CUST-00567,John Jackson,Corporate,East,2023-04-02
+CUST-00568,Elizabeth Taylor,Consumer,East,2024-03-25
+CUST-00569,Joseph Martinez,Corporate,South,2023-01-05
+CUST-00570,Barbara Miller,Corporate,Central,2024-01-14
+CUST-00571,Karen Davis,Corporate,South,2024-01-31
+CUST-00572,Michael Moore,Consumer,South,2023-01-13
+CUST-00573,Elizabeth Moore,Corporate,East,2024-05-01
+CUST-00574,David Smith,Home Office,Central,2023-02-23
+CUST-00575,Michael Taylor,Consumer,East,2024-05-12
+CUST-00576,Robert Rodriguez,Consumer,West,2024-04-04
+CUST-00577,Thomas Wilson,Home Office,South,2024-05-13
+CUST-00578,John Jackson,Consumer,South,2023-02-08
+CUST-00579,Charles Jackson,Consumer,West,2023-05-02
+CUST-00580,Linda Rodriguez,Corporate,South,2023-12-25
+CUST-00581,David Hernandez,Corporate,East,2024-04-28
+CUST-00582,Michael Jones,Home Office,East,2023-03-26
+CUST-00583,Joseph Anderson,Corporate,Central,2024-05-08
+CUST-00584,Michael Anderson,Corporate,East,2023-02-16
+CUST-00585,Jennifer Martinez,Home Office,East,2023-04-21
+CUST-00586,David Jones,Consumer,Central,2023-07-22
+CUST-00587,Thomas Johnson,Home Office,West,2023-01-16
+CUST-00588,Richard Anderson,Home Office,West,2023-02-18
+CUST-00589,Joseph Brown,Consumer,East,2024-03-01
+CUST-00590,Elizabeth Jones,Consumer,Central,2023-12-18
+CUST-00591,John Jackson,Home Office,East,2023-01-12
+CUST-00592,John Miller,Home Office,West,2023-02-17
+CUST-00593,David Brown,Consumer,East,2023-03-28
+CUST-00594,Charles Wilson,Home Office,East,2023-07-15
+CUST-00595,Susan Garcia,Corporate,West,2023-05-21
+CUST-00596,William Anderson,Consumer,West,2023-11-28
+CUST-00597,Linda Thomas,Corporate,South,2023-02-01
+CUST-00598,John Rodriguez,Corporate,West,2023-11-26
+CUST-00599,Thomas Davis,Home Office,East,2023-07-15
+CUST-00600,Barbara Thomas,Home Office,Central,2024-04-12
+CUST-00601,Charles Taylor,Corporate,West,2023-01-14
+CUST-00602,David Martin,Consumer,Central,2023-01-30
+CUST-00603,Jessica Taylor,Corporate,West,2024-05-13
+CUST-00604,Jennifer Brown,Consumer,Central,2023-10-01
+CUST-00605,Mary Davis,Home Office,South,2023-07-01
+CUST-00606,Jennifer Garcia,Consumer,Central,2024-04-12
+CUST-00607,Charles Smith,Home Office,West,2023-10-16
+CUST-00608,Michael Thomas,Home Office,South,2023-01-20
+CUST-00609,John Johnson,Consumer,East,2023-09-27
+CUST-00610,Jessica Smith,Corporate,West,2024-02-17
+CUST-00611,Robert Hernandez,Home Office,Central,2023-01-31
+CUST-00612,James Jones,Home Office,West,2024-02-01
+CUST-00613,Patricia Taylor,Corporate,Central,2023-12-27
+CUST-00614,Richard Jackson,Consumer,Central,2023-03-11
+CUST-00615,Jennifer Wilson,Home Office,Central,2023-03-31
+CUST-00616,Sarah Martin,Corporate,West,2023-07-13
+CUST-00617,Linda Martinez,Consumer,East,2024-04-30
+CUST-00618,Charles Gonzalez,Home Office,Central,2024-04-16
+CUST-00619,Karen Davis,Home Office,South,2023-03-14
+CUST-00620,David Williams,Consumer,Central,2023-03-27
+CUST-00621,John Hernandez,Corporate,Central,2023-04-18
+CUST-00622,Elizabeth Williams,Corporate,East,2024-01-04
+CUST-00623,James Johnson,Corporate,South,2024-05-11
+CUST-00624,Jennifer Wilson,Corporate,Central,2023-10-07
+CUST-00625,Richard Brown,Corporate,West,2023-03-25
+CUST-00626,Joseph Williams,Consumer,Central,2023-05-14
+CUST-00627,Patricia Williams,Corporate,South,2023-03-24
+CUST-00628,John Moore,Consumer,South,2023-12-27
+CUST-00629,James Wilson,Home Office,South,2023-03-22
+CUST-00630,Mary Brown,Corporate,West,2023-07-29
+CUST-00631,Sarah Moore,Corporate,Central,2023-05-02
+CUST-00632,Patricia Johnson,Corporate,South,2023-03-20
+CUST-00633,Mary Lopez,Consumer,Central,2024-02-26
+CUST-00634,Karen Thomas,Consumer,West,2023-03-29
+CUST-00635,Linda Williams,Corporate,Central,2024-02-06
+CUST-00636,Richard Thomas,Corporate,Central,2023-02-16
+CUST-00637,Sarah Gonzalez,Consumer,South,2023-07-09
+CUST-00638,Jennifer Anderson,Consumer,South,2023-05-15
+CUST-00639,Elizabeth Rodriguez,Home Office,East,2023-02-13
+CUST-00640,Barbara Moore,Corporate,West,2023-10-11
+CUST-00641,Mary Gonzalez,Home Office,South,2023-10-21
+CUST-00642,Elizabeth Thomas,Corporate,East,2023-09-15
+CUST-00643,Charles Taylor,Home Office,West,2023-03-03
+CUST-00644,Joseph Garcia,Consumer,West,2023-03-06
+CUST-00645,Mary Wilson,Consumer,South,2023-04-14
+CUST-00646,Robert Martin,Corporate,East,2023-02-14
+CUST-00647,Richard Moore,Corporate,Central,2023-09-24
+CUST-00648,Joseph Smith,Home Office,South,2023-02-27
+CUST-00649,Susan Jones,Consumer,East,2024-04-18
+CUST-00650,Patricia Jackson,Consumer,Central,2024-03-25
+CUST-00651,Susan Rodriguez,Corporate,South,2023-01-20
+CUST-00652,Jennifer Rodriguez,Corporate,South,2023-01-20
+CUST-00653,Richard Hernandez,Home Office,South,2024-04-16
+CUST-00654,William Lopez,Consumer,Central,2023-06-09
+CUST-00655,William Thomas,Home Office,West,2023-03-10
+CUST-00656,Linda Anderson,Corporate,South,2023-11-06
+CUST-00657,John Miller,Corporate,South,2024-01-15
+CUST-00658,Jessica Taylor,Corporate,West,2023-02-03
+CUST-00659,Linda Taylor,Corporate,East,2023-03-30
+CUST-00660,Michael Miller,Consumer,South,2023-01-26
+CUST-00661,Barbara Miller,Corporate,South,2023-09-16
+CUST-00662,Richard Brown,Home Office,Central,2023-09-08
+CUST-00663,Karen Anderson,Consumer,South,2023-10-28
+CUST-00664,Sarah Lopez,Corporate,Central,2024-01-19
+CUST-00665,John Martinez,Consumer,West,2024-03-13
+CUST-00666,Charles Miller,Consumer,West,2023-05-18
+CUST-00667,Susan Taylor,Consumer,East,2023-08-31
+CUST-00668,Robert Garcia,Home Office,West,2023-05-10
+CUST-00669,Karen Martinez,Home Office,Central,2023-08-05
+CUST-00670,Richard Lopez,Corporate,South,2023-06-04
+CUST-00671,Thomas Martin,Corporate,East,2023-09-19
+CUST-00672,Barbara Moore,Home Office,Central,2023-06-02
+CUST-00673,Patricia Thomas,Consumer,Central,2023-11-24
+CUST-00674,David Rodriguez,Corporate,Central,2023-04-07
+CUST-00675,Robert Taylor,Consumer,South,2023-12-05
+CUST-00676,David Jones,Home Office,South,2023-06-01
+CUST-00677,William Wilson,Corporate,East,2023-10-26
+CUST-00678,Charles Miller,Corporate,West,2023-12-18
+CUST-00679,Sarah Thomas,Home Office,Central,2024-03-08
+CUST-00680,Jennifer Moore,Consumer,South,2023-03-07
+CUST-00681,William Moore,Consumer,Central,2023-12-02
+CUST-00682,John Davis,Corporate,Central,2023-08-04
+CUST-00683,David Lopez,Corporate,South,2024-03-11
+CUST-00684,Patricia Thomas,Consumer,East,2023-08-30
+CUST-00685,Michael Taylor,Consumer,South,2023-09-29
+CUST-00686,Linda Wilson,Consumer,West,2023-03-12
+CUST-00687,Michael Hernandez,Corporate,South,2023-03-15
+CUST-00688,David Garcia,Consumer,West,2023-06-10
+CUST-00689,Mary Smith,Corporate,West,2023-10-23
+CUST-00690,Jennifer Thomas,Consumer,South,2023-11-21
+CUST-00691,Susan Gonzalez,Corporate,South,2023-01-03
+CUST-00692,Mary Moore,Consumer,East,2024-04-01
+CUST-00693,David Taylor,Consumer,East,2023-11-17
+CUST-00694,Elizabeth Davis,Home Office,Central,2023-03-08
+CUST-00695,Patricia Gonzalez,Home Office,West,2023-02-03
+CUST-00696,Mary Martinez,Corporate,Central,2023-08-11
+CUST-00697,Robert Hernandez,Corporate,West,2023-03-26
+CUST-00698,Richard Smith,Consumer,West,2023-04-19
+CUST-00699,James Jackson,Home Office,Central,2023-12-31
+CUST-00700,Mary Gonzalez,Home Office,East,2023-11-01
+CUST-00701,Mary Brown,Home Office,East,2023-12-20
+CUST-00702,Patricia Wilson,Corporate,Central,2023-08-31
+CUST-00703,Robert Miller,Home Office,East,2023-06-04
+CUST-00704,Susan Brown,Home Office,West,2023-08-03
+CUST-00705,Patricia Taylor,Home Office,Central,2023-02-28
+CUST-00706,Patricia Thomas,Consumer,Central,2024-03-01
+CUST-00707,Thomas Miller,Corporate,Central,2023-03-24
+CUST-00708,Mary Moore,Corporate,South,2023-06-19
+CUST-00709,Elizabeth Smith,Consumer,East,2024-03-03
+CUST-00710,Charles Thomas,Consumer,East,2024-01-06
+CUST-00711,Patricia Rodriguez,Home Office,Central,2023-05-16
+CUST-00712,Joseph Johnson,Consumer,East,2024-03-12
+CUST-00713,Linda Lopez,Home Office,East,2023-02-18
+CUST-00714,Mary Smith,Consumer,West,2023-06-18
+CUST-00715,Barbara Anderson,Home Office,East,2023-07-10
+CUST-00716,David Garcia,Consumer,South,2023-05-20
+CUST-00717,Richard Thomas,Corporate,West,2023-02-27
+CUST-00718,Robert Johnson,Consumer,South,2024-02-15
+CUST-00719,Charles Anderson,Consumer,Central,2023-11-10
+CUST-00720,James Jones,Corporate,East,2024-03-30
+CUST-00721,Susan Anderson,Consumer,Central,2023-01-07
+CUST-00722,Thomas Jackson,Home Office,Central,2023-09-23
+CUST-00723,Thomas Martin,Consumer,West,2023-09-04
+CUST-00724,Barbara Gonzalez,Consumer,East,2023-01-06
+CUST-00725,Jennifer Taylor,Corporate,West,2023-02-08
+CUST-00726,Jessica Hernandez,Consumer,Central,2023-01-26
+CUST-00727,Thomas Davis,Home Office,South,2024-02-23
+CUST-00728,Elizabeth Williams,Corporate,South,2023-02-15
+CUST-00729,Jessica Anderson,Corporate,South,2024-01-17
+CUST-00730,James Brown,Corporate,East,2024-02-27
+CUST-00731,John Martin,Home Office,West,2023-12-02
+CUST-00732,Joseph Hernandez,Corporate,West,2024-03-08
+CUST-00733,Joseph Hernandez,Home Office,South,2024-01-02
+CUST-00734,Barbara Anderson,Consumer,West,2023-01-02
+CUST-00735,David Lopez,Home Office,Central,2023-10-08
+CUST-00736,Thomas Lopez,Home Office,West,2023-09-10
+CUST-00737,Robert Wilson,Consumer,West,2023-04-07
+CUST-00738,Patricia Gonzalez,Consumer,West,2024-01-02
+CUST-00739,David Brown,Corporate,East,2024-01-31
+CUST-00740,Joseph Anderson,Home Office,West,2024-05-08
+CUST-00741,Jessica Smith,Home Office,South,2024-03-05
+CUST-00742,Charles Thomas,Home Office,West,2023-12-21
+CUST-00743,Charles Garcia,Home Office,East,2023-07-18
+CUST-00744,Karen Martin,Corporate,South,2023-08-03
+CUST-00745,Karen Davis,Corporate,Central,2024-05-11
+CUST-00746,Linda Anderson,Consumer,Central,2024-03-07
+CUST-00747,Sarah Hernandez,Home Office,West,2023-04-13
+CUST-00748,Michael Martin,Home Office,Central,2024-04-16
+CUST-00749,Robert Garcia,Home Office,Central,2023-12-30
+CUST-00750,Patricia Lopez,Home Office,South,2023-12-12
+CUST-00751,Sarah Martinez,Corporate,East,2023-01-13
+CUST-00752,Richard Jones,Consumer,West,2023-05-17
+CUST-00753,Jennifer Martinez,Home Office,East,2023-12-20
+CUST-00754,Linda Miller,Home Office,South,2023-02-22
+CUST-00755,Karen Moore,Consumer,South,2023-05-02
+CUST-00756,Thomas Martinez,Home Office,South,2023-07-18
+CUST-00757,Susan Hernandez,Home Office,Central,2023-04-14
+CUST-00758,Karen Anderson,Consumer,Central,2024-01-22
+CUST-00759,Charles Moore,Home Office,West,2023-05-31
+CUST-00760,Joseph Garcia,Home Office,West,2024-01-12
+CUST-00761,Thomas Brown,Corporate,Central,2023-10-12
+CUST-00762,William Jones,Consumer,Central,2023-01-03
+CUST-00763,David Anderson,Home Office,East,2023-03-20
+CUST-00764,David Martin,Consumer,Central,2023-09-09
+CUST-00765,Charles Moore,Corporate,Central,2023-09-27
+CUST-00766,Elizabeth Garcia,Home Office,West,2023-08-01
+CUST-00767,Sarah Moore,Corporate,West,2024-03-28
+CUST-00768,Michael Hernandez,Corporate,West,2024-05-01
+CUST-00769,Karen Taylor,Corporate,East,2023-02-28
+CUST-00770,Barbara Anderson,Consumer,West,2024-05-05
+CUST-00771,Mary Hernandez,Corporate,East,2023-07-17
+CUST-00772,William Moore,Home Office,Central,2023-09-21
+CUST-00773,Thomas Anderson,Corporate,West,2023-06-14
+CUST-00774,Thomas Williams,Consumer,East,2023-11-17
+CUST-00775,John Miller,Home Office,West,2024-03-18
+CUST-00776,Susan Brown,Consumer,South,2023-11-28
+CUST-00777,John Jones,Consumer,Central,2023-01-20
+CUST-00778,John Williams,Consumer,Central,2023-10-13
+CUST-00779,John Jackson,Consumer,South,2023-07-18
+CUST-00780,Joseph Gonzalez,Corporate,South,2023-12-11
+CUST-00781,Patricia Moore,Consumer,East,2024-01-23
+CUST-00782,Charles Johnson,Home Office,Central,2024-04-20
+CUST-00783,Thomas Brown,Corporate,Central,2023-11-07
+CUST-00784,John Martinez,Corporate,East,2023-08-31
+CUST-00785,Jennifer Moore,Consumer,South,2024-02-12
+CUST-00786,Sarah Martinez,Home Office,Central,2024-05-05
+CUST-00787,James Moore,Home Office,East,2023-01-03
+CUST-00788,Charles Martin,Corporate,East,2023-06-06
+CUST-00789,Michael Lopez,Consumer,West,2023-03-24
+CUST-00790,Jennifer Davis,Home Office,West,2023-02-28
+CUST-00791,Jennifer Jackson,Consumer,South,2023-11-27
+CUST-00792,Sarah Williams,Corporate,Central,2023-02-20
+CUST-00793,Michael Jackson,Corporate,Central,2023-03-07
+CUST-00794,Elizabeth Brown,Corporate,West,2023-06-12
+CUST-00795,Jessica Anderson,Corporate,Central,2023-12-22
+CUST-00796,Charles Jones,Home Office,Central,2024-05-05
+CUST-00797,Susan Garcia,Consumer,West,2023-12-31
+CUST-00798,Susan Rodriguez,Corporate,Central,2024-03-25
+CUST-00799,Jessica Anderson,Corporate,Central,2023-09-07
+CUST-00800,Sarah Brown,Consumer,East,2024-03-06

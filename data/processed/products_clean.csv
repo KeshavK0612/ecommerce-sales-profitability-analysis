@@ -1,0 +1,131 @@
+product_id,name,category,subcategory,cost_of_goods_sold,list_price
+PROD-ELE-0001,Phone Model B1,Electronics,Phones,168.45,347.53
+PROD-ELE-0002,Phone Model C2,Electronics,Phones,654.19,1071.19
+PROD-ELE-0003,Phone Model D3,Electronics,Phones,463.94,884.25
+PROD-ELE-0004,Phone Model E4,Electronics,Phones,413.57,877.0
+PROD-ELE-0005,Phone Model F5,Electronics,Phones,535.07,1021.76
+PROD-ELE-0006,Phone Model G6,Electronics,Phones,522.46,977.98
+PROD-ELE-0007,Phone Model H7,Electronics,Phones,562.8,926.5
+PROD-ELE-0008,Phone Model I8,Electronics,Phones,34.94,58.44
+PROD-ELE-0009,Phone Model J9,Electronics,Phones,582.38,1074.37
+PROD-ELE-0010,Phone Model K10,Electronics,Phones,489.94,789.88
+PROD-ELE-0011,Laptop Model B1,Electronics,Laptops,226.47,480.11
+PROD-ELE-0012,Laptop Model C2,Electronics,Laptops,341.54,713.68
+PROD-ELE-0013,Laptop Model D3,Electronics,Laptops,95.47,173.65
+PROD-ELE-0014,Laptop Model E4,Electronics,Laptops,70.6,122.31
+PROD-ELE-0015,Laptop Model F5,Electronics,Laptops,16.59,27.55
+PROD-ELE-0016,Laptop Model G6,Electronics,Laptops,525.0,1157.34
+PROD-ELE-0017,Laptop Model H7,Electronics,Laptops,411.67,825.73
+PROD-ELE-0018,Laptop Model I8,Electronics,Laptops,112.1,181.34
+PROD-ELE-0019,Laptop Model J9,Electronics,Laptops,368.34,686.13
+PROD-ELE-0020,Laptop Model K10,Electronics,Laptops,650.9,1048.55
+PROD-ELE-0021,Accessorie Model B1,Electronics,Accessories,407.83,882.43
+PROD-ELE-0022,Accessorie Model C2,Electronics,Accessories,31.31,62.9
+PROD-ELE-0023,Accessorie Model D3,Electronics,Accessories,172.94,289.62
+PROD-ELE-0024,Accessorie Model E4,Electronics,Accessories,150.91,292.31
+PROD-ELE-0025,Accessorie Model F5,Electronics,Accessories,309.13,628.69
+PROD-ELE-0026,Accessorie Model G6,Electronics,Accessories,221.5,474.89
+PROD-ELE-0027,Accessorie Model H7,Electronics,Accessories,680.31,1059.64
+PROD-ELE-0028,Accessorie Model I8,Electronics,Accessories,493.1,783.5
+PROD-ELE-0029,Accessorie Model J9,Electronics,Accessories,608.37,1162.6
+PROD-ELE-0030,Accessorie Model K10,Electronics,Accessories,170.09,339.09
+PROD-ELE-0031,Printer Model B1,Electronics,Printers,375.54,700.68
+PROD-ELE-0032,Printer Model C2,Electronics,Printers,264.95,461.34
+PROD-ELE-0033,Printer Model D3,Electronics,Printers,334.61,711.4
+PROD-ELE-0034,Printer Model E4,Electronics,Printers,64.31,107.24
+PROD-ELE-0035,Printer Model F5,Electronics,Printers,706.9,1167.62
+PROD-ELE-0036,Printer Model G6,Electronics,Printers,241.29,495.92
+PROD-ELE-0037,Printer Model H7,Electronics,Printers,208.31,423.86
+PROD-ELE-0038,Printer Model I8,Electronics,Printers,691.69,1066.3
+PROD-ELE-0039,Printer Model J9,Electronics,Printers,595.86,1060.21
+PROD-ELE-0040,Printer Model K10,Electronics,Printers,157.31,287.54
+PROD-FUR-0041,Chair Model B1,Furniture,Chairs,215.65,260.61
+PROD-FUR-0042,Chair Model C2,Furniture,Chairs,127.64,168.02
+PROD-FUR-0043,Chair Model D3,Furniture,Chairs,497.59,662.72
+PROD-FUR-0044,Chair Model E4,Furniture,Chairs,288.94,360.96
+PROD-FUR-0045,Chair Model F5,Furniture,Chairs,101.08,135.0
+PROD-FUR-0046,Chair Model G6,Furniture,Chairs,311.61,409.27
+PROD-FUR-0047,Chair Model H7,Furniture,Chairs,422.12,535.44
+PROD-FUR-0048,Chair Model I8,Furniture,Chairs,193.37,232.75
+PROD-FUR-0049,Chair Model J9,Furniture,Chairs,410.13,494.26
+PROD-FUR-0050,Chair Model K10,Furniture,Chairs,311.25,434.48
+PROD-FUR-0051,Table Model B1,Furniture,Tables,132.13,160.15
+PROD-FUR-0052,Table Model C2,Furniture,Tables,573.07,741.84
+PROD-FUR-0053,Table Model D3,Furniture,Tables,249.5,354.09
+PROD-FUR-0054,Table Model E4,Furniture,Tables,379.38,528.22
+PROD-FUR-0055,Table Model F5,Furniture,Tables,433.16,595.98
+PROD-FUR-0056,Table Model G6,Furniture,Tables,621.67,760.44
+PROD-FUR-0057,Table Model H7,Furniture,Tables,393.45,504.89
+PROD-FUR-0058,Table Model I8,Furniture,Tables,336.03,411.25
+PROD-FUR-0059,Table Model J9,Furniture,Tables,296.7,358.08
+PROD-FUR-0060,Table Model K10,Furniture,Tables,357.87,486.98
+PROD-FUR-0061,Bookcase Model B1,Furniture,Bookcases,400.15,517.41
+PROD-FUR-0062,Bookcase Model C2,Furniture,Bookcases,131.34,175.79
+PROD-FUR-0063,Bookcase Model D3,Furniture,Bookcases,564.12,741.76
+PROD-FUR-0064,Bookcase Model E4,Furniture,Bookcases,80.62,101.63
+PROD-FUR-0065,Bookcase Model F5,Furniture,Bookcases,126.42,149.16
+PROD-FUR-0066,Bookcase Model G6,Furniture,Bookcases,315.43,442.03
+PROD-FUR-0067,Bookcase Model H7,Furniture,Bookcases,408.95,563.28
+PROD-FUR-0068,Bookcase Model I8,Furniture,Bookcases,415.09,504.13
+PROD-FUR-0069,Bookcase Model J9,Furniture,Bookcases,551.94,726.21
+PROD-FUR-0070,Bookcase Model K10,Furniture,Bookcases,545.6,708.31
+PROD-FUR-0071,Furnishing Model B1,Furniture,Furnishings,513.56,614.29
+PROD-FUR-0072,Furnishing Model C2,Furniture,Furnishings,389.18,544.54
+PROD-FUR-0073,Furnishing Model D3,Furniture,Furnishings,386.21,454.46
+PROD-FUR-0074,Furnishing Model E4,Furniture,Furnishings,563.63,753.3
+PROD-FUR-0075,Furnishing Model F5,Furniture,Furnishings,294.0,373.62
+PROD-FUR-0076,Furnishing Model G6,Furniture,Furnishings,526.31,706.12
+PROD-FUR-0077,Furnishing Model H7,Furniture,Furnishings,263.64,371.72
+PROD-FUR-0078,Furnishing Model I8,Furniture,Furnishings,302.39,411.59
+PROD-FUR-0079,Furnishing Model J9,Furniture,Furnishings,228.19,312.89
+PROD-FUR-0080,Furnishing Model K10,Furniture,Furnishings,529.47,730.89
+PROD-OFF-0081,Paper Model B1,Office Supplies,Paper,32.5,87.27
+PROD-OFF-0082,Paper Model C2,Office Supplies,Paper,10.72,39.67
+PROD-OFF-0083,Paper Model D3,Office Supplies,Paper,64.91,136.69
+PROD-OFF-0084,Paper Model E4,Office Supplies,Paper,30.5,90.55
+PROD-OFF-0085,Paper Model F5,Office Supplies,Paper,20.01,40.16
+PROD-OFF-0086,Paper Model G6,Office Supplies,Paper,55.79,112.06
+PROD-OFF-0087,Paper Model H7,Office Supplies,Paper,27.3,79.34
+PROD-OFF-0088,Paper Model I8,Office Supplies,Paper,25.21,57.5
+PROD-OFF-0089,Paper Model J9,Office Supplies,Paper,45.67,121.03
+PROD-OFF-0090,Paper Model K10,Office Supplies,Paper,6.61,17.77
+PROD-OFF-0091,Binder Model B1,Office Supplies,Binders,37.37,88.63
+PROD-OFF-0092,Binder Model C2,Office Supplies,Binders,26.89,81.34
+PROD-OFF-0093,Binder Model D3,Office Supplies,Binders,18.74,92.56
+PROD-OFF-0094,Binder Model E4,Office Supplies,Binders,26.69,60.82
+PROD-OFF-0095,Binder Model F5,Office Supplies,Binders,27.85,83.71
+PROD-OFF-0096,Binder Model G6,Office Supplies,Binders,9.45,28.45
+PROD-OFF-0097,Binder Model H7,Office Supplies,Binders,14.97,73.6
+PROD-OFF-0098,Binder Model I8,Office Supplies,Binders,23.42,87.49
+PROD-OFF-0099,Binder Model J9,Office Supplies,Binders,27.94,60.92
+PROD-OFF-0100,Binder Model K10,Office Supplies,Binders,60.29,129.85
+PROD-OFF-0101,Art Model B1,Office Supplies,Art,9.55,36.01
+PROD-OFF-0102,Art Model C2,Office Supplies,Art,66.96,142.49
+PROD-OFF-0103,Art Model D3,Office Supplies,Art,20.4,77.23
+PROD-OFF-0104,Art Model E4,Office Supplies,Art,38.06,120.53
+PROD-OFF-0105,Art Model F5,Office Supplies,Art,50.05,103.32
+PROD-OFF-0106,Art Model G6,Office Supplies,Art,18.43,59.59
+PROD-OFF-0107,Art Model H7,Office Supplies,Art,30.63,121.05
+PROD-OFF-0108,Art Model I8,Office Supplies,Art,22.97,71.81
+PROD-OFF-0109,Art Model J9,Office Supplies,Art,6.33,15.04
+PROD-OFF-0110,Art Model K10,Office Supplies,Art,18.05,56.88
+PROD-OFF-0111,Fastener Model B1,Office Supplies,Fasteners,24.12,109.23
+PROD-OFF-0112,Fastener Model C2,Office Supplies,Fasteners,18.58,61.3
+PROD-OFF-0113,Fastener Model D3,Office Supplies,Fasteners,9.37,44.4
+PROD-OFF-0114,Fastener Model E4,Office Supplies,Fasteners,2.81,10.5
+PROD-OFF-0115,Fastener Model F5,Office Supplies,Fasteners,9.83,27.94
+PROD-OFF-0116,Fastener Model G6,Office Supplies,Fasteners,0.88,3.59
+PROD-OFF-0117,Fastener Model H7,Office Supplies,Fasteners,48.15,139.75
+PROD-OFF-0118,Fastener Model I8,Office Supplies,Fasteners,8.16,30.82
+PROD-OFF-0119,Fastener Model J9,Office Supplies,Fasteners,22.53,77.56
+PROD-OFF-0120,Fastener Model K10,Office Supplies,Fasteners,27.71,93.05
+PROD-OFF-0121,Appliance Model B1,Office Supplies,Appliances,16.77,55.24
+PROD-OFF-0122,Appliance Model C2,Office Supplies,Appliances,69.39,146.4
+PROD-OFF-0123,Appliance Model D3,Office Supplies,Appliances,16.29,42.84
+PROD-OFF-0124,Appliance Model E4,Office Supplies,Appliances,38.26,101.11
+PROD-OFF-0125,Appliance Model F5,Office Supplies,Appliances,15.68,31.65
+PROD-OFF-0126,Appliance Model G6,Office Supplies,Appliances,23.8,106.14
+PROD-OFF-0127,Appliance Model H7,Office Supplies,Appliances,23.52,83.34
+PROD-OFF-0128,Appliance Model I8,Office Supplies,Appliances,27.55,84.75
+PROD-OFF-0129,Appliance Model J9,Office Supplies,Appliances,13.64,53.43
+PROD-OFF-0130,Appliance Model K10,Office Supplies,Appliances,7.49,35.49
